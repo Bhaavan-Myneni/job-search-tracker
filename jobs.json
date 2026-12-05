@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T21:22:45.679Z",
-  "count": 88,
+  "updated_at": "2026-12-05T21:09:04.561Z",
+  "count": 92,
   "jobs": [
     {
-      "id": "a3ZFUmtodUNXSzc4amlXbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVpCVVVWck1WUlVORVUxVlhoMFUzUjNjMDEwU21WSFprdHBYM2MyZFVKUVNVSjJVeTB5YTI4M1QwNUtRakU0VDBwYVp6WkpSRmxFYjFsUVYyRXlTVkZCWnpkaVJFVnRNRk5KY0c5ZlExRlFTVE40ZURkTmNVWnJjVVZaVDE4NE1Vc3lhMVpLVTFKMWFYbHRUbEV3V1doTFpXOVlSQzFOTVdaaVdrWk1WSEJuYTJaSmFVOFNGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkR1JYWktlbGN3UlVGdFJVZ3paSEI1YlU1amJ5MXJUbTA0YjJaUjo5YmUzN2M2OA",
+      "id": "a3ZFUmtodUNXSzc4amlXbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVlJoYWs1MlRWQlZlbXhqYlRoRVlWVkJaMWhYYTFwMFpuVnNjRWhVV1hOV1NtWkZSV2w1Tm10QlJIWnBZM2RXWkVJdGFsaDNhVjlMWVhwRFFWZEVhbTFoZEdwRmJUVjVTbGREWWxGS2NtUjVOVTlJYm5SclpteHBSRkpvVFVGZmNWWTVYekZCVDBWaWVXbzBOMGhrUVU1QlZYUnNWbXBhWTA5dGJERmxPV2sxYXpCdGJHSVNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkSU0wRmliVkp2TjNOaWJFVjJVbXN0WTA5WU1XVllRMjR0YUZsQjo5YmUzN2M2OA",
       "title": "Data Scientist Job at Leidos in North Chevy Chase",
       "company": "Leidos",
       "location": "Chevy Chase, Maryland",
@@ -16,7 +16,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "TnpaeUYwcTlkMmFIQWo1VkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkE0YVZoTlNWUm1ZMmRJZEdKNGVFOXJTSFZmU0VOSVNGUkVNMDVKUVRkWFNHWm9OWHBzV1VZNFIzcHJhSEpzUzJseVl6SjJlR2hxV2xwaFVXNVNUVEEzY1RScVJsRndaRzlwVTAxc09VTm1NR1IwVW13dE5WOUhjRXhyVGpWM2JsVTBZa05HWDJoeWNWcFlXa293YkhkelRIZDRVRGRrZEdJMVpEZE5XWE00ZVdWaFluRVNGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkRkxXTTFNbW81ZDFOd1JGQjNMV2RMTUhCaVVtNVdRVFkwVkhKbjpiY2M5MzJmMw",
+      "id": "TnpaeUYwcTlkMmFIQWo1VkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFZRTVhVelN6SlZVMWhqZUdOSFR6aDVYMFpEUzJSWVgzYzRRbU5aVDBzNFVHTmpXR0o1U0c1V05qbGtaMnBoTTFwWGNYcGlTelZsYVhsMFJuUnNTamx4YlZsakxYVjRUVVZYV1dsM1ZIbHVlWFJvZWpoU1NGRTNka2RxVWtjdFJHRnNXVjh3Tm5KeGIxcElRV2hmWWxWR1gzZEJTMEp0YjFoR1RHRXhTWGROYWxsd1ZsRVNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkR1VYWlZSWGxrYlMxdllrNWpkMmh4U2pGSlp6Vk1Va2R0VG5CUjpiY2M5MzJmMw",
       "title": "Data Scientist - $69300 - $103770 Yearly Salary",
       "company": "Canon U.S.A.",
       "location": "Melville, New York",
@@ -29,7 +29,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "a3ZFUmtodUNXSzc4amlXbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXaTFJYm1wb1lqUlJkV056UnpoME5IbG9VbTFLYVc1b05FNTBSRE5tV2pWUmVYWldSemhKVnkxblQxcE1hSGRwTkhCd01IWjBSVlZ1Ym1GM1JtdEdlR0l0Ym1ocmRWOUNUMGh4TkdrNVZuWmFXREZtUjNGcVMxRk9UeTFHYzFWWlZsWm9jVTR6WmxaMmNGQnBZa1JIVVhRd0xYRlRPRGRJYVVVMVJXOUlWMk40VTFacGNrY1NGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkRlgyZHBiamxmUm01QldVdEVSWEJpU1dsNVpFdE5VUzFMTlZwbjo5YmUzN2M2OA",
+      "id": "a3ZFUmtodUNXSzc4amlXbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1V3ZEU1V1NERmZjRnBpT0VNM1pVVkJZVmRTTUVWdlYwVkZTbkV0VFhreE9XRkhVSGhGYlZOQ2JrMXpRMFExWDNOV1lreEVlbm81YUhnNGFYbHpha0pZV201aVpreGplRVJpY2tGRmRuSllaVloxTFdwTGVrdEhZV0YwVEcxWlZ6SmZSVVp6WHpaSWRERkdWRVZwTXkxQlFtMWtTWFU0ZDFkaVdWQlpiRnB6U2xVeFpGZ1NGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkSFRGb3dhWEV5VEdsSGF6Um1kRVpxWmxaemFYcHVRMU01WlZSUjo5YmUzN2M2OA",
       "title": "Data Scientist Job at Leidos in North Chevy Chase",
       "company": "Leidos",
       "location": "Chevy Chase, Maryland",
@@ -42,7 +42,20 @@
       "sponsorship": "no"
     },
     {
-      "id": "TnpaeUYwcTlkMmFIQWo1VkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2xMVFVVelp6QjBZVEJ5TldOS1NWOU1ZazVIWWtJd2FrMW5VbXd3UlZKSFNEUkRURlJDTm5KaWVsaGxOMnRqV0VoVFRteG1jMk41Vmt0clIyeDFSbFZoVW01d2IzWktPR3MzYlhWUU4wcFhOMHA0Y0ZoVGJrdzNhV2wyY1V0cVJVRjJZM2xzYzJjMWJsVlhlVWh5V1VGaVEzTTBUSGxzWlVsMFExUmhTMTlHYUZWNlIxSVNGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkRlQxZ3RTMEozWlVjNGFWUlRSV296TFZwS1NWSjBWMk52UVVoUjpiY2M5MzJmMw",
+      "id": "RFRLQ1pkSEh2ZjlBUW12X0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVU55VlZKaVRtSlRRbU5yVjFZelZFdFdUalJ1T0hWd1pHbHlUWFZPWm14NlRGQlBTVTlvT0hGSlZHODNTVlZvZWxwWlpIUllPWGRPWkVnMlZrTkJSVWt6TmtOeWMwcENlRkZrTTNCNlJFaDRPRnB2U0dkM2NIaFdWV0YzZVVoMmVtOVlWRll6ZW1WMlMzQkJkV3BpTW1FMlozbHdiamwxVGxWUE5tdFFOemxrU1doc1gyUVNGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkR09HcHFZVGxHY0ZWU1pIZEJZVzFxYW10WVJ6Y3lkRVpLZUY5bjo2NjY4YzAyMQ",
+      "title": "Data Scientist - AI/ML, Enterprise Data Strategy & Analytics",
+      "company": "WISC Enterprises, LLC",
+      "location": "Ohio",
+      "posted_at": null,
+      "url": "https://builtin.com/job/data-scientist-ai-ml-enterprise-data-strategy-analytics/12811333",
+      "source": "Built In",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "TnpaeUYwcTlkMmFIQWo1VkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2hST1VKbFIxTkxORkZ3TTFneWVUZFhRMnRuYkZaUVRHWnpjMHhSTVhJMFEzVjNjbXhEZUdKcmVtbEtOek5DUzJGNVVWOUNjMmxIWlc5ZlVYTkZNa2h1T0hkYVRtWklaSEZCVWpac2R5MU9SemMxWmtOTVp6Y3dXa0ZRUTNwUVV6QkdTRzQ1UmtScFJGWlJZbFo0ZWtWZlUzWjJUVTFMZUhSUFNVcFRaWHBxVTBkRlJ6Z1NGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkSU1ucGxOVTFuYjJ0RWEwOUJhR3BPVm1wWFgxRlFZVjlpV0U1bjpiY2M5MzJmMw",
       "title": "Data Scientist - $69300 - $103770 Yearly Salary",
       "company": "Canon U.S.A.",
       "location": "Melville, New York",
@@ -55,7 +68,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "NmZyQUVidHR1c0RrQTJmRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTlHTm1aT1NHUnBkMEZpWmxCd1ExWTJXVFZoV0dkYVNUSmlVa2hwVWpKU1RVbGhjVlpGVm5GNmNXVTJSbGRTVkZScWVtMUVjbkJ4TVVWellVaDZUemxNWkZJeGRuUkhkRWhOU0hoNmRHZE9aazVJTXpBdGFGRkdiRVJpVTNaM1J6azNRbGRaTUVZMGRXTnZWa05NTmtaRGN6QkRPRnBtUW1SYVpUQldNbEZCTUZOcWVUUVNGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkRmEwTjNla1JrWTJ4WU5FWnlWM0ZTYVMxbGVVTklaVFExWms5QjplNDlhNDRlMg",
+      "id": "NmZyQUVidHR1c0RrQTJmRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTlwYVZOMVkxbFlYeTFpWjNGNmNHNDRWMUJSVUVGT01uSXdabkZyTjJ4YVpGZHRia2hHTUVzM00zaHBjMWcxU2pZeE9XbHpaa2c1TVdwNFJqaHlVREpLYmxwNFdETlNSa1ZFZEdaSWQzRjFaRjlLTVdaVlpUbHJVM0poZVRkcE1IRnNTME5sTFZkdmFFVm9OMDlSTFZwMlVqQkJZekpFZEdKeFpYRXRhMlpyUkVWelMyTVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSFIwSm1VekJqUW1JMGJIUjJTRFpRVDFkV04yVmpSWGhaUTNoUjplNDlhNDRlMg",
       "title": "(USA) Data Engineer III",
       "company": "Walmart Global Tech",
       "location": "Black Springs, Arkansas",
@@ -68,7 +81,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "Rl9waHBzRFdvOEZFNHU4VUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2t5ZG5VNGRVRkRla1oyVDIxc1p6WkxYelJ5TkVJeFYyZEdZMjVIZW5oclRVWk5lbFJNWkhwSmRqQmhVMk5sUm14VmNVWjVXV1JwVEhoMmQyVkxiRWg2UlZJMmJtZFBPVGd5YjBoNWVuUm5OWGh5YjNock9WQnhWbFZrYWtKM2QxQlZaSGw2YW10UU1FZExlRzlpU2pSYVJHdGtVblEzTUdNeE9ITjVURGR1YUhOU1lVa1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkRllrSndiMXA1UjNsaE0yTkhXbTFyWjA1c1JDMTFVVkpXWVc5Ujo2NzUzOGNhNw",
+      "id": "Rl9waHBzRFdvOEZFNHU4VUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2wwUmtKTWQzTmhPV1JXUlU5MlJWRmhXSEpSY21sWlZGRktRMmxxYWt0MFpXVnhjbmcwY2xOTU0xWlRiMmxOWm1ORGRVcDFUbFZEZVVFelVXbzNNamN0WVhkcFVVdzRWeTFpWnpkYWVFcDFhRVZCYjNBd1IyeG1aM1J6ZUVkbU1EVnFaV3BhVlZaQ2NFZFJWVTFLZEZOd01WQXhZMmt5ZGtOVFdXUkVVa1J5TUVkeU5YZ1NGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkRlUwc3llR00zTWxSUVNGcFBVVkIyVmtwWFJqTkxVVTlHWkZobjo2NzUzOGNhNw",
       "title": "Data Engineer",
       "company": "CVS Health",
       "location": "",
@@ -81,7 +94,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "Smw0VUJvQjREenBoV1gtWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVVZEWkc4MWR6WlBNeTB0YmpKWE5FbHZWMmxLV0VORFMwb3diRGxuTW10RGJVVjBRV0p1ZUc1dGNEWkVXa0k0UzIweFFuZ3RTMXBHYldwRlFreFVTM2R0Um1kbmFsRlRXRlJoTFhSeWVscExaRWRqVjB0d2NFVklSazVCYURjM1F6QjZNRkp1Y0daTlNERXlhWGRGVGpOWGJrWldiMHBCYTBWNlIwMUNSWGxhTTB4TlZXMFNGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkR1dGbDBkMDUzWlVGaU5rUlVUVEU0Y2xaU05WOXFhMFZoUzFSbjo2NzUzOGNhNw",
+      "id": "Smw0VUJvQjREenBoV1gtWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVzVPT0hwckxYRlpWMWhCVGxvNFp6WmZiMlUzYmtOa0xVbE9kR3RqZUZOclRrVXpObWxNZURadU5UaDJWRE5oTkUxRmJWSnFWMUZWWVdaMWNUVXdkbFJ3VEd0eVJWWk5OR2RRWjNkRmRreFBaWHBQUVhKNFJFdzVTV2hyU1V0WllscHFiWFZSWlZwa1FVTmFZVjkwWVdKM0xWODFWM04xWVRaNFoySmFaMkZIYW5FMFpURVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSVZYQndWVmd5TldoWk1qWXpjbEp0VW5CS1NsRTFkVlJvVEZoQjo2NzUzOGNhNw",
       "title": "Data Engineer",
       "company": "Leidos",
       "location": "Herndon, Virginia",
@@ -94,163 +107,20 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "RHBpQUNNbG5CODlyc0RpQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZUzFmY2xWVmJHOUJSVTVSV21wcmIxTTRVRFJtVkdaNmRURlpVVFF3WkdFME1VTjRNazh0Y0hOeFRuQnhhbVkwU0U0MldIaGtUazlRTkdsMFJGcGlZMDV1VEVJeVpEaGlNalZLVTNOeWRVUnlVMDQwZUV0UVgyaDBOVnAwWjNORExYazFOR2R1V0hGNVFVRTFSVFZuV1hOS0xUZGpYMngyVGxsUGVtcEVPUzFIYzNaV1dIb1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkSGJFcEhUamRqTkhCeGRGcFNlbVJVUkdaNldUaGtiM1J4YUVObjo2NzUzOGNhNw",
-      "title": "Data Engineer",
-      "company": "Booz Allen Hamilton",
-      "location": "Zion Crossroads, Virginia",
+      "id": "ZWoxTUdLRmRvQjJGQldmM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVWwwTlZkck9HSmxYMGwzTTJzeWQycHlSSGhrVEc0ME9IQlZWRmt3YkROWU1FMXZWVGhaVkV0aVRFZ3liMjFoZVRaRVl5MTViMlp6VG5GSU5UQnBRVEZOY21keE9XZGxObGx3T1dSWlVrOVRRMWhuY25saFMwTTNkMlJTVmtocmR6UkVNRTVIY21kYU5HYzRibGx0TFhGVmVqTTJMWEZwUWxKaFdYWjFRM0pFV0RWR1pIVVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSFJqWTRTVWhmWTBORE1uZDFkVll4WlRkcE0yRnBWVWhYYVVsMzowYzY5NWFmMA",
+      "title": "Azure Data Engineer",
+      "company": "Apptad Inc",
+      "location": "Texas",
       "posted_at": null,
-      "url": "https://www.monster.com/job-openings/data-engineer-va--5aa6542a-24c0-4192-b286-8227902b1e1f",
-      "source": "Monster",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "no"
-    },
-    {
-      "id": "bTNxWUhKalVtVWJVbkV2b0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWR3VUVkaFNHcG9OWE5YTjFoUlpWWk1VVU52VVZWcWNFSktWbmRoYkVKeWMxTm1kbkJ5Y1hGb1oyWlZTamh4VWxsZmNXNW1jbEZVUWxOSU9DMXBZMHR3TVVacWNqSjRlREpLYm10VFFsQTJNM001Unpka2FtdFlNV2c0YnpaaE5YZERSa0ZqYm1OSE1GbFRRamxJVUZoUFpqSXdaM2Q2VVRocmFEZ3llWFJKV21GM2NtY1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkSU1YbFRWVk40VkRjeU0wdFZRV2xMU1dwSWVERkxkQzFWYUhSbjo1ZjY0OTFiOA",
-      "title": "Senior Data Engineer Databricks - Remote - USA",
-      "company": "FullStack Labs",
-      "location": "",
-      "posted_at": null,
-      "url": "https://www.ziprecruiter.com/c/fullstack-labs/Job/Senior-Data-Engineer-Databricks-Remote-USA/-in-Pierre,SD?jid=9fcbcdc57e88f452",
-      "source": "ZipRecruiter",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "ZXdFdUNVdmVnbjY3dDcxMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmxtT0hobGFFeDRTMDVZV2w5eWRIZElXa1ptWXpaSGQyRXpkSGR0UzBaUlJqRXpZVWxUVVcxaGRVVmlWMDk0TVVsQ2MwdzVlVmxuTm5nMWRVTlRZMjlMUjJwM2FGZEdibVJZTldOeWMxZGFkRGd5T0VGNFYyOXlTSEpNUW1zMmMwMDRVWGR5ZFZwTlFYUllZeTFqVURKdFFtdFZlWFJJWTNsSGRqTnRjVzkwVlVoWlNrZ1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkSFlXbGFPVGhtV0MxYVVGUkdUekl6ZUZaeFRXSk5iRFJUTjIxbjpkY2IyNTE4NQ",
-      "title": "Data Engineer, WW Ops Finance S&A",
-      "company": "Amazon",
-      "location": "Irving, Texas",
-      "posted_at": null,
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-ww-ops-finance-s-a-at-amazon-4498219833",
-      "source": "LinkedIn",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "LWs4anNWdmpIdkVsalZ2REFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2R5UlZwalZGWktVeTEyV25SZmVYTTRRemgyWjJSb2NtaEdiV2xFTXpGdlZuWkhSVVZHVW1KWVlsTklNMTlsWDNCeFowdFJRbFZzWlZZNWRrNHRUek5HV25CQ1dVNWlSVTl2UW5NNFZXMVJWWHBoYTNCWU1IVktUbGxKWldGQmNXdFdNRUZuTkdORlpYcHJlWFExYW1odFZqWnZValIyUmpod0xVWkZSM2huUTBST1Rtd1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkR1MxOVNSbkY1VkZRM2FVMDVTMVpyZDJjMWEwNW9XazFYTjJaQjpmMDcwM2FmMw",
-      "title": "Junior Data Engineer - Databricks",
-      "company": "Resultant",
-      "location": "Indianapolis, Indiana",
-      "posted_at": null,
-      "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320-junior-data-engineer-databricks",
-      "source": "Smart Recruiters Jobs",
+      "url": "https://www.talent.com/view?id=648751009565772877",
+      "source": "Talent.com",
       "role_category": "Data Engineer",
       "remote": false,
       "match_score": 10,
       "sponsorship": "unknown"
     },
     {
-      "id": "NmZyQUVidHR1c0RrQTJmRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXhCTW1KSGIxZDFhV2RyYjJadk4xOXNiVmxhZG5OQlprOUpja1ZSVVhneVkwOU9VazQ1UkdNMmNrWndVVVZFVFZjd1RsRjJibVF6U2xGSWVtRnhPVFJyWDNGS1dXMXZOVEp4TVRKV1ZFazNiRVE0WkZkU01HRk9lR0pQWkdWdk0ySnRXRkJIY2tkcVIwdHNSelZvTkhvMFdFYzVMVE5OWDBsdmJ6RnJiVTAwTWxkV2NXc1NGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkR09ESmtVVGhSWmtoV1EwRjFOR3gxYWtVMVoyZDZValY0U2sxQjplNDlhNDRlMg",
-      "title": "(USA) Data Engineer III",
-      "company": "Walmart Global Tech",
-      "location": "Black Springs, Arkansas",
-      "posted_at": null,
-      "url": "https://builtin.com/job/usa-data-engineer-iii/12614909",
-      "source": "Built In",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "Rl9waHBzRFdvOEZFNHU4VUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEpRTkVKTFNuUXhNMWhsY21OZlJGa3RlRk0xU25FNE5WVmlRWFJWWlVWMk1rdDNOVEp2V2xsSE1EY3hhSFJDZUVkWU0zYzFSa3h5TFRsUGNsRkthbmxXYlcxS1kxazNiSEJpU2sxbFprSXlhVXcyTjI1NVdtWkJWbXhUV0ZKak9IbHRPRXB2Y0VGdmNITnJXamx2Y0RSTGFsZEtWRGMzUjJVMVIwVkpNMGx6ZDFCb1h6a1NGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkRk4wWjJaVzl1VEZOeGFUZHBORmN0T0U1Mk1sUm5PVVZQTjJsbjo2NzUzOGNhNw",
-      "title": "Data Engineer",
-      "company": "CVS Health",
-      "location": "",
-      "posted_at": null,
-      "url": "https://builtin.com/job/data-engineer/12765355",
-      "source": "Built In",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "Smw0VUJvQjREenBoV1gtWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZUzFqY0RNMFNFOXBNVmhxVjFGM01FOVJZM2gyUTJaWVlYYzJYM2xxWjBKeGVYVkNabGhtU1hkSGFVTkNTSE5MTkZNeFZ6ZFdTRWRaYWtGTmFWTlJXVGxzTm1KUGJrNHhNV2RCVkdsbmJHNUtNbTFOVG5kNmREUkllV2hEUkdWM0xXZGhOM2MzVlRsSlpqTXhlRWh3VkZrMlJXSjNVbk42YjNCcU1tNWZiRlZHUlhoRmVIb1NGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkSE1sWTFkVmR2WDBNek0xRkZVMkZyY0doSGFUSjFVVGc0TUVGMzo2NzUzOGNhNw",
-      "title": "Data Engineer",
-      "company": "Leidos",
-      "location": "Herndon, Virginia",
-      "posted_at": null,
-      "url": "https://careers.leidos.com/jobs/18537838-data-engineer",
-      "source": "Leidos Careers",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "RHBpQUNNbG5CODlyc0RpQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGhRVVRoTFYyb3hiSG8zWW5FeU9YRjRTbXBZWDJKYWMwRkNWRGxIWlRkR1pGOW1XV3AwWldOblZUVkhXRm93UzJGRk5FUmFZVEJFTlc5NFVEYzJVR3BpTW5FMlNYRmtXRWd5ZDFRMVVHdFZPRlo1TldGVE0waHNjblpWYUV0RE1tVTJPRTF5VVdocFpHWjZkREJTTnpOclpsSXdZemxwTldaNlMyUXpUMTlFZGtGVWRFc1NGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkSVJHMXJSakV0Y2s5bWFVMTNUM1I1Ym5SMFZEaEtkRk5pTTFsQjo2NzUzOGNhNw",
-      "title": "Data Engineer",
-      "company": "Booz Allen Hamilton",
-      "location": "Zion Crossroads, Virginia",
-      "posted_at": null,
-      "url": "https://www.monster.com/job-openings/data-engineer-va--5aa6542a-24c0-4192-b286-8227902b1e1f",
-      "source": "Monster",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "no"
-    },
-    {
-      "id": "bTNxWUhKalVtVWJVbkV2b0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEpqTFV4cU1tcEZYelJSWHpobFZWVmtSWFp1WnpkdGRubE9lV0ZPV1hsM1lteE9SalowVkhodFFWaFpTRU5oV1VSRFpYZzBObFpTV25WR1ExWnhkWFZ3TmtsVlFYbzBjbnBaVkV4WWIzSkdjVkpRYW1zeE9UUTRWbFpQUjBrMU1YVlZhVXBxWkV4WlpVUnlTbU5KV1VwWmQyWmpjalpaUWxsZlJUTk5RbUpMTlRCTFoxTVNGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkSFQwbGllRXd3T1VKZloyczVVbTh5ZURoSVltcElVbE5WY2xkMzo1ZjY0OTFiOA",
-      "title": "Senior Data Engineer Databricks - Remote - USA",
-      "company": "FullStack Labs",
-      "location": "",
-      "posted_at": null,
-      "url": "https://www.ziprecruiter.com/c/fullstack-labs/Job/Senior-Data-Engineer-Databricks-Remote-USA/-in-Pierre,SD?jid=9fcbcdc57e88f452",
-      "source": "ZipRecruiter",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "ZXdFdUNVdmVnbjY3dDcxMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFJQVkV0M2IxTnRZbE40TnpWNE5HTkhSWGhWUVhaaGJ6ZGphamQ1WlcwMVRXUmFRUzF6UW5BNGNHZ3hSMFoyWlZwNFMwcEROMGg1VFRCaGRsa3hSR04yTkhkRGRXOVhXVUZ0ZW5aWmRrZHViR3cwVkhGaFdqVjZkR0kyVkUwd1prZE5aVkJtYVVkNFUwNVNWblpwTW5vNGVuSXhRbHB6Y2psRGJFdDJXSGhyUTFCRFMwTVNGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkSFVtWmpSVzE1TTFWVGNWb3RhekJ4YjBNeGJsRnlUR3RsZW5GMzpkY2IyNTE4NQ",
-      "title": "Data Engineer, WW Ops Finance S&A",
-      "company": "Amazon",
-      "location": "Irving, Texas",
-      "posted_at": null,
-      "url": "https://www.linkedin.com/jobs/view/data-engineer-ww-ops-finance-s-a-at-amazon-4498219833",
-      "source": "LinkedIn",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "LWs4anNWdmpIdkVsalZ2REFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXh0WTNnMmVsUmZXVVZZU0RWaVRsWnhaMVY1UlRCNE1XRkxiRzUxTWpGS1IwTmlkM0pJVjI1RFZVWjNVa2RmWWpkU1dHeHJVV3M0T1RKMmEwWXliVGcwY25ZNFpXOW9kV3h1UjJKMlVHMVNlVlpXTVVjNU5qVm1kWEZIWkdSbFltOVZSalJTY1dsT1MxaHpUbGxrVm5GUFprcHBMVzVsYTBOMFpWazVabk5JT1Mwek9YWVNGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkSWVHdHpOMDlpTFRKbGQyRTFjbEJHZEZCVFZ6RXdOVFl6T1RkQjpmMDcwM2FmMw",
-      "title": "Junior Data Engineer - Databricks",
-      "company": "Resultant",
-      "location": "Indianapolis, Indiana",
-      "posted_at": null,
-      "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320-junior-data-engineer-databricks",
-      "source": "Smart Recruiters Jobs",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "X3M2ZXRnb1RadE9PRm9ZSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkJKVG5oMlprWklTRmRNTkcxNmVFaFJlR05pVVdZdE0yVm5SbE50ZVVWa09HcG9UM05HV1UxUmNrNUhNV1ExYmxOWE56aE9jM1JSTmw5a2F5MUJkRzV6WXpjMk0wMXdOMTl4T0daV2JXNU5iamRNTldnelprSkNVVVk1T0VaUU1saHpRMEZ0WkRST2JFdHljalpzYW5kbGVuZEdZbTVuWVRoWWJWWkROMWxIV1RWTVNFb1NGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkR1ZXcDJUMkpwVjA1V01EaEVhVXhuYjAxMlh5MU1RVWxFY1hGbjpmOWYzNWNkZA",
-      "title": "Remote Associate Data Analytics Engineer",
-      "company": "Sigma Systems, Inc.",
-      "location": "Pittsburgh, Pennsylvania",
-      "posted_at": null,
-      "url": "https://www.careers-page.com/sigma-systems-inc/job/3W79399V",
-      "source": "Careers-Page.com",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 10,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "MHU3VU1sSDNVeE1KQVd0SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXaTFYUlhkNVFtMXlTemR0Tm5CSVNXSnphWGhyUlhaVGVqWnhVVlZQTm5sbU4wMWlhMHBaT0dGdGExcGZSV3RNYVdOd1YyOTZhMEkwVVc5SFVXRk1OMFUwVFVKUVFrVnlTR0pvYlhCdlFuUXhVRmc0ZW5WYVIyWlhORjl3TkZCM2FISkVkalZxWm1kS1IyTjZPRFJ4WlVsd1pHazVaVGhEVlRoWGMyOXdVV1F4WkVoZlpYVVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkRk5rMHdWbE5zYjJ0ZlgwUmtZeTFRUlRCWVVWUklTVU5hUVRkUjowODFjMTEyNg",
+      "id": "MHU3VU1sSDNVeE1KQVd0SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkowWkdwaVpsVnNRVFJ4YzB4S1dHbDRTRUpuY1RkcE9EaG1NVU50UWtKMWVFbG9VVGRQVVdWNVZWVlFhakYzYTFweFdGWnhhR2R3Um14VE9VYzVZakIzUVc5RFVtMHdla1UxU0hsd1JXUkpkV1l5YmtKTldHTkZhVk5GVkUxRGQyWkVjMlJRUXpVeVV6aEtUVUp3TjNadVkzUnJPR2wzYlRsRGQwWkZiV3hqYjBWVlZ6TVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSVVtWnNWM0pxYkMxeE9IWkVRbnB6TjNOWVNGYzFVbHBJZEZkbjowODFjMTEyNg",
       "title": "Customer Data Engineer",
       "company": "Analytical Boost Inc",
       "location": "Bentonville, Arkansas",
@@ -263,7 +133,150 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "RkVlTXU5RjNENnA1ejNQakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTFCTTFsT05tUk1YMXBPUW5SWGEzbFdjRFJsWVUwdFZVZEpORlJaU0VWbVEwMUJYMmxQU1ZkaFFubGZPQzFmVmxGeFNuTTNhV2xSU0RSS1FubGpjR3hHWkZBNFZFcFhMVEZaYTNSMFN6YzBkVFZFY2taMmNtMUVRVmRSWlUxNFluUkdRbWsxV1V4dFExcDNYemhvVkZCRFdIVjFWWFp4V2xCSFZXRklha3BKWkRaalNVUVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkSVJIVTRVMVJpTjAxUWVXOUJOeTFrZHpkTFkzSmlibGR1TWsxMzo5YTYwMWI5Mw",
+      "id": "bTNxWUhKalVtVWJVbkV2b0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3d4U2xGV2IxQmhOMmd6VVhReU16UnZXVFZvTTFwU1YzbzJVMFJIZWs5WVgwUm1OVlZtUjNWdVMzTTJXR3hXYmtkS1pXdGxURTlSVmxsWk9VRmhOMFJXTlZjNGJXdDBMWEZPVUZCUE1FUm5NMWxxUmxFd1QzWnZOVXBIZVVKM1JHOWFlVFUzTm5wRk1WSkpNMkZXUkZSeU5saG5iV05DTUZGS1RGY3hSUzFKU1ZORldESVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkRmRVRnlVMUZqUWtNMlVtZFNXbnBXWW10Wk5uWXpNekIyUmxObjo1ZjY0OTFiOA",
+      "title": "Senior Data Engineer Databricks - Remote - USA",
+      "company": "FullStack Labs",
+      "location": "",
+      "posted_at": null,
+      "url": "https://www.ziprecruiter.com/c/fullstack-labs/Job/Senior-Data-Engineer-Databricks-Remote-USA/-in-Pierre,SD?jid=9fcbcdc57e88f452",
+      "source": "ZipRecruiter",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "NmZyQUVidHR1c0RrQTJmRkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbVZzWDNkdlNYcHJhVFpQUmxSbGVrZDRRbloyYjFWTVFUQlRhMGhGZG1oSFRFMTJSMmx3YkZONE5HbEZVREV3UldwZk1FaFFNekYyWm1OZk1tMW5Wak0wWVZsaU4weDFYemg2U0ZadFIyUjFXRGQyYnpaUlQyOHpSVmwxVmsxblp6bExjMGRmWjBrM1MzbzVkSFpQZW1KMVkyaDRXWHBtVWpsa1dqaGpXakZLZERsM1dVY1NGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBnemFXbGxTa1JFU0hNdFJUWXpUVFpmUjJoZk9HaGhWM2xoT0hjOmU0OWE0NGUy",
+      "title": "(USA) Data Engineer III",
+      "company": "Walmart Global Tech",
+      "location": "Black Springs, Arkansas",
+      "posted_at": null,
+      "url": "https://builtin.com/job/usa-data-engineer-iii/12614909",
+      "source": "Built In",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "Rl9waHBzRFdvOEZFNHU4VUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVFZTZVhGdmVIUjNVbGxNWkdodWNXd3dla1poWTBkRlNXTkRjMVpvYlRORGNYRTNiMDlXYkhSa01sQklkM1UzZWtwNVVsZ3dlRmxhVm1sYWNXVnlWRzFCTjFReFpXdEVjVTF0VDBocU5EQmtaMlV4VWtSdFdWZFpjV1V4VkMxQ1NWaFJaSE5mUWtkNlpXZHVkRVJsVUhkWlRDMWhVWE0yTFhsQlJVZGpMV2RFYUdKcll6QVNGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBkNVdGaFpla0ZYYUc5c2JVWlhNMmMzYW0xbFNIcE1iRE50UzJjOjY3NTM4Y2E3",
+      "title": "Data Engineer",
+      "company": "CVS Health",
+      "location": "",
+      "posted_at": null,
+      "url": "https://builtin.com/job/data-engineer/12765355",
+      "source": "Built In",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "Smw0VUJvQjREenBoV1gtWkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZa3RaYkhObFZITlBOa2xDU1hsSWRXcFpaRzlsYlV0MlgxTnNjV1J5ZUVoWFEyYzFkVzVoVUVkQ1lrTjVTMTloYUdoQ1ZsZHJiVXQ2WWpSNFMzVTJPVTFOWjFGNVVWQjNPV2hYY0ZKTlVXMXJha2xvTTBKTmQySXlkakpRTlVwSFNrVm9TVjlDY2tkQk16SXdiMlpIZGs1aVlWWTNObEYzY2pKTU1rNW9jM1pvVWxsMVowc1NGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBoWlNsUnVhRXAzZVc1T2F6ZDRkM0IyVTFoMlNFcHNiVzFOVTNjOjY3NTM4Y2E3",
+      "title": "Data Engineer",
+      "company": "Leidos",
+      "location": "Herndon, Virginia",
+      "posted_at": null,
+      "url": "https://careers.leidos.com/jobs/18537838-data-engineer",
+      "source": "Leidos Careers",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "ZWoxTUdLRmRvQjJGQldmM0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbkZNY1U4ek1ERmhNRFZpWlUxdU4xUjZNR1ZLV1c1S00yMUdkWGQwVTFabVRISmZRMFkzT0hSTVMyZE1WemRDVmxSQk1FRjBNMTlFZVRKTFJ5MDJkR1ZrUmkxdE5tbDVVbXR1U3pCVmRUVXpZVUptTm10aFdFeDJNMUpIV0ZCVlprTmpUbkkxTTJNdGJ6SlBRbFZtVjJSMU0wSTVTRlkyTFRsVWRGTndVWFJsYzJrdFZtSVNGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBkSFltcDJORzF2T0U1ZlgxQmFZemw2WXpOZllWZFJPRVZGTUVFOjBjNjk1YWYw",
+      "title": "Azure Data Engineer",
+      "company": "Apptad Inc",
+      "location": "Texas",
+      "posted_at": null,
+      "url": "https://www.talent.com/view?id=648751009565772877",
+      "source": "Talent.com",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "MHU3VU1sSDNVeE1KQVd0SkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXbGx2TFVKVU1HNVdUVXMyVWpkRVUwZEtUWFpoVWkxa1ZsVmtXR1J1TUZWbFZHUkdTR1I2VEVNNFNGZzVNMmRWUTIxaVdWRjBXak55ZG5wUmVYUlVibEJTYVdoSk9HRjNTV3haZDBWSmExVllhRkY1Y0VzemFUUlRRMUF5VkVwWmVsRTFjVXBzZURBNWVYcHVZVEpyU0d4Q01HUkljREJhVURJME9VRnlNVVpNVlZwdVVHUVNGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBnMlZ6UnNiMGRsZDJ4UE5FNHhMUzF6VG1seFJWUjFTVVYwWm1jOjA4MWMxMTI2",
+      "title": "Customer Data Engineer",
+      "company": "Analytical Boost Inc",
+      "location": "Bentonville, Arkansas",
+      "posted_at": null,
+      "url": "https://www.linkedin.com/jobs/view/customer-data-engineer-at-analytical-boost-inc-4496633128",
+      "source": "LinkedIn",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "bTNxWUhKalVtVWJVbkV2b0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVjlMYTJaWU0yaFlhV1ZKVHpGTU1HRk9TalIwWkVoclpUQlRTMEZLVUhGV05WOUlOalJ2TFZwaWNIbEZlbkpUVDFKcE1VeG1TRmRYTVUxM1pIcHhURWxSTlVSbWFsSm5VazVoVFRaYU1XSjZXamh4TkhoYVV6RjNaaTFxU0d0blprTnJjbWQ1TFRSaGJtTkpSMmh1VjNWVmJXeEZjV1ZsV2xsdVUwbzBSMHBKZW01SE1ETVNGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBaUlJFTjVlSEU1UjJwRlVrcG5UMmt3VWt0MVdrcHliSFptTlZFOjVmNjQ5MWI4",
+      "title": "Senior Data Engineer Databricks - Remote - USA",
+      "company": "FullStack Labs",
+      "location": "",
+      "posted_at": null,
+      "url": "https://www.ziprecruiter.com/c/fullstack-labs/Job/Senior-Data-Engineer-Databricks-Remote-USA/-in-Pierre,SD?jid=9fcbcdc57e88f452",
+      "source": "ZipRecruiter",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "bkhwU0V0TjJRMkxGM1NkTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1kwU1dKV1pWUmtYMHRFVmxwRFQwazVjMk5zY2tFdGMyUktSREpWWWtaVWMzcDVabVJCTjJ0dU5sTkVZMmR1ZURKd1NtMWFlbFI0VkdSaVQzaGhUVmx1VnkxM1RHMWpaMWRSTUZSWmRUZFVYekl6Y2xCS1RFb3phemxQUkVRMGJ6ZDBhekZtZFhkbVVHTXdVVEIyZDJaMmNuQlNkRGszTFZkRGVrNW1kMEpFVWxsM2JWRVNGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkSGNIWkhSRVpmV1VKSVEwbDVNM0Z5UWxVd1gwOUdlR1JIVFRaQjpjNTliOWMxMw",
+      "title": "Senior Associate AI Engineer",
+      "company": "Global Payments, Inc.",
+      "location": "Milton, Georgia",
+      "posted_at": null,
+      "url": "https://www.dice.com/job-detail/36e433a3-99ca-4434-ad06-f2f12e80cc4c",
+      "source": "Dice",
+      "role_category": "ML Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "bkhwU0V0TjJRMkxGM1NkTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWQ0VTJNMVlXZEhXbG8xV21wWVluaDBkM05JU0VGTmVXZFRUM3BDTjNWVGFIcElkMFV4ZFZkcE9GQk1WMDVCYlVabU9HRm1SVEF5YWxvM2VHSktNaTFCUzNoNU5VRkVWVU5yVGt0TGNtNVNOakZpUW10ZmRIQTFTVkJuYmxOaWFGSjRURGRNVkUxRE5XRlZiVzEyZW5KcUxVeFNabUZpT0UxV09VTmpiVVZEUnpKa1l6a1NGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkR1ZtSTJVbDlvVTJFM1NVVXpiV1U0UVc1aGJUZG1NMWxNWnpSQjpjNTliOWMxMw",
+      "title": "Senior Associate AI Engineer",
+      "company": "Global Payments, Inc.",
+      "location": "Milton, Georgia",
+      "posted_at": null,
+      "url": "https://www.dice.com/job-detail/36e433a3-99ca-4434-ad06-f2f12e80cc4c",
+      "source": "Dice",
+      "role_category": "ML Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "X3M2ZXRnb1RadE9PRm9ZSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamx2TFc5Qk1GSjJXaloxYUdGNFpHTjJVR0oxZUVOT1V6ZGxMVkZrWTFsaVJ6bEpORlpUT1hwVlZETkxiRk0yTkhrM1dtSmxRa0ZxYTNkc2JVNVZkRmhGWVRVd2FVUlZaRTV1UzNOdVIyUjZkR0pXYmxwTFZqaERPV0ZuYUZKbVpYWXRaV3RCYjBaVlFtSldiRmQzYW5kSVVXVkhRVXN6U3pWNFpYQXhOMlJ6WkMxbGJVMFNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkSWVXTXpXV3RETnpOb1NsTXhkVzl0ZDNkM05tSTFjalo1WXpSQjpmOWYzNWNkZA",
+      "title": "Remote Associate Data Analytics Engineer",
+      "company": "Sigma Systems, Inc.",
+      "location": "Pittsburgh, Pennsylvania",
+      "posted_at": null,
+      "url": "https://www.careers-page.com/sigma-systems-inc/job/3W79399V",
+      "source": "Careers-Page.com",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "MHU3VU1sSDNVeE1KQVd0SkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGsxTFdvNWRYWTRXblkxT0dwNFdXeFJORkJaTjNScFVFNW9YMEozYzFwdE1WWXlWSEJtWmt0eFNHNXFkWEJzUjJGSWRGTXhaMHc0YzBWM2RtSnJMVU40UTFkQ1FuaEhTVEJwYmt0aGF6bDRkMmxvVmt4RWFscERSMEZPT1RSYWMwRnlWVEozVTJwQlJsWTFlakY2YlZSVWMyRk9OMWd4V0dscWJHWTVOazQyVUZFdFZsVVNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkR04yOU5RMFpxZGtwaGNUbGhNRXgxY21ZM1JYbGZWVjlRUTFKMzowODFjMTEyNg",
+      "title": "Customer Data Engineer",
+      "company": "Analytical Boost Inc",
+      "location": "Bentonville, Arkansas",
+      "posted_at": null,
+      "url": "https://www.linkedin.com/jobs/view/customer-data-engineer-at-analytical-boost-inc-4496633128",
+      "source": "LinkedIn",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 10,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "RkVlTXU5RjNENnA1ejNQakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFZFZVhObmR6STRVMGhrYms1WU1WQmxjWFowYWsxMFpHcHZhRXA2YnpJNWJFNVFRbWxWWjFkWk1sZDBPVmhqT0VoMldWSkNaMVoxU1hob2R6Tk9OMEppWnpScFpreEtjV2w1VVV0MFZURkhUVEpaTW5sV1RraExaM014UjBSa1ozQmFabE5DT0VOTU9IQmZlVkJwTFRWUllsZFVRMnh1TmtsYWVFZG9UVmxOUWxCWU5WRVNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkRmFreE1VVFI2TVdkNVlrVnRXRWhyWld4NWRHd3lURFl5YzNGQjo5YTYwMWI5Mw",
       "title": "Developer - Analytics Engineer - Level 2",
       "company": "Duke Health",
       "location": "Durham, North Carolina",
@@ -276,20 +289,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "ZFlQWDFwNVB6ZFAwTERUTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFZTYzJ4dU1GZENibnBNYkdOaU5rWkNUMEpvVmpGalZUbDRNblZhY25SSWRIUlpRMEZ3Ym05eGFrRkljakZqWVRRemFWWkdiVGhhYTFBeVRHRmhXVzlRV1VoZmRYQXlSa1pCVWtObFJHOXhZekpKUlVKVFZVZFNRM0pHZGtwaVlVeFpXbEZMVG5oWk9GWmtRa0pNTm1aVWJHbGtTWHBCUVZvM2FHeG9kM0pVVldSeFMxVVNGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkRlREZzJXR052YWxWRVgwSnZkRmN3Y0hCaU9YcHBPRTlNWmkxbjo3YzU2NjViZQ",
-      "title": "Associate Data Scientist - Pro Intelligence",
-      "company": "The Home Depot",
-      "location": "",
-      "posted_at": null,
-      "url": "https://builtin.com/job/associate-data-scientist-pro-intelligence/12779469",
-      "source": "Built In",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 9,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "amJMLU5DLXloQTE3bS1IVUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV3d0Um5ablVIZExhRVpaY0c5b2Iwa3hTREJVZURWMldFY3pZbk40U0ZnNVlqbDVXRXhYUkU1WVREQlNjMEpSUVhOaldUQnRhMk50UkZsTWFETk9ZMkV5WW1JNVNpMHlXVmxIWVdKd1NWbHJhbmN4YURkc2FHaDRiWGREYWxGbVYxUXROMWxSYWpoNlFtSmpOMkp5YUVrMWJuUXhWVlZYTVUxUlQzZDNUbmhUZGt0bVlra1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkSGNWOXVlVmx0UkhOQ1JrUmpXSE5aTmtSRmFqQndPVjl6ZUZSUjpmMDViZWQ4OA",
+      "id": "amJMLU5DLXloQTE3bS1IVUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkJCYXpsc1dFWmZiMk54UjA0dFdVRk5VbmxKTFRaNU5TMU1Wbkl5YlhOQ01uUmxka3A1ZFRoT2VUa3dSWFpNTUZoWU5GSTFOMnd3YmxvNFZqVlRkM3ByT1RSSlF6UjVaMGh0VFZkbVpqbHlkMlJOVWpsVFRHSnhVbVZXWTFadFNuQnRaM3BpZFdKaVdHdEtSR0l6VFMwNWNFMDVZMVZuYlcwd09XbEpOR3RGWW1jNU4zTVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkRlltTkVVVmwwYkRsaVNFdEpRV05WV0ZOdmNXeHFlSEJsTVRkQjpmMDViZWQ4OA",
       "title": "Databricks Data Engineer (Data Product Creator)",
       "company": "PTR Global",
       "location": "Irvine, California",
@@ -302,7 +302,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "amJMLU5DLXloQTE3bS1IVUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGx6ZWpOdmFUbEVaWFl6UnpOblZHMWpXVkEyVUhKNGQxRXlhbTF2WDNaNVZVaGFkMlEzVUdsRWVuQXRObTEyWTA1SlNGYzVWVGRCTkhKbmFUZGZOekpMUTBsd2NVbHNNM0p0VEVweWRGWk9RMko0U1hGNFV6bG1hMVpxU1Vjd01uRnRXV0pVWTFWNlZrUnFSbWMzUTFkNGEyMTFUbDlmVTNKaGEzVmpVVGhmY25KNVMwUVNGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkR1pYbGxOV2h1TUhObVlWaDZRbVJDUkd0UVNVSnROR2hxY2w5QjpmMDViZWQ4OA",
+      "id": "amJMLU5DLXloQTE3bS1IVUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZblJ6YUdOclRFZHBYMnQ1YnkxcVdVeGlaR1JaWm5KTFkxSk9aRXR4T1cwdFJUUllUSGRzZW1FdGFUZFlhRTR4UzFaRFJXaDVjMkZzVUhkalVWZG1Uekk0ZG05Q1VUVXRXa2hUZG1GM055MXFiMGMwWWtSblpuUkhUbXh2T1hSQ1ZUTmFWMnhNY1haZmFFeEZiM2hGT1hjMlpGOVhlRzA0YldFMGVFVktWblkzTkVwWGFIZ1NGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBoNVlpMVhUbWt6Y2xwRlQyczFReTFOVTB0UWVFWndNRlo0Ym1jOmYwNWJlZDg4",
       "title": "Databricks Data Engineer (Data Product Creator)",
       "company": "PTR Global",
       "location": "Irvine, California",
@@ -315,7 +315,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "TjR0SDFZakJGQjdqa0drM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbDg1TkdoaWNUUkViVXBIWnkxZlVFNW9SRFoxVGxoTWRtWjJWMGRSYm5oaU5tVmtTUzFFUjJwZmQzVTBXRzFHVDFsRk1sQmZlRmR3T1ZnM1JtWlBYMUpaZW1KQkxTMVBOV2hpU2xGRE1YVnBNbXgwTjI1MlFVWnliMmRJVDFFemExUllSamN3VkhGcVZtRldTeTFmT1hkdVZWWjZWVzF4YzNkNlQyRXpNVzlsVUZoQmVEQVNGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkSFdqQmpNblEwUkZselFYWnNXbU0xUlRsRFYxaFBUMTlaVUZOUjo0MmRiMTJlYQ",
+      "id": "TjR0SDFZakJGQjdqa0drM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RLTVRWUWREVTJNVFJCYW00NGMzWmxWMDF2ZVdaZlNUbGlRMGxmWkhsUWR6Sklaa1JQYUVVNE5ITmhRMjB4VERGUU9HMVdaREpEY0hsU2FEUnVOR3BPVUZGb1REVTJkMjFqV1Vac2ExbFZUMjExVTBkUWJGWm9SWFJtTjNsbmJGOHhPRXBKWTFsWU1IcDFSa2N3VDJSWVpFa3lPSHAwVm5oRVZFMUhjRnA2TW1wU1kwZ1NGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkSFJFSmZUMDk1UmkxaU5WSkllR1V6ZGsxTGRWOUJRVTlMWmtaQjo0MmRiMTJlYQ",
       "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
       "company": "Netflix",
       "location": "New York, New York",
@@ -328,7 +328,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "TjR0SDFZakJGQjdqa0drM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamw1Yld0dVh6Z3RkbVpPY1dsMFQzbDJZMlUwTVRCVmMzVlpkR3R2V25STldrbDBVR3N6ZG1wMUxYcHRTMjVIV0cwemR6UXlPSFZVZFdOYVZWSjVaVlozWWpsa1VtbHJPRkYxWm10Rk4yOUVRMWRaVVdFM1RUUmlWR2htUlVocGRXcFphamc1TlRkWlNUbGxka0ZwTlZscVNXZFlPV1JRVjIxRmVqQlNOVGxGWjJ4U1VsY1NGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkSFpraFFRVEJVY2pCS1RXWjVjM0ZwZGxCb01XYzRaMDlPT0VOQjo0MmRiMTJlYQ",
+      "id": "TjR0SDFZakJGQjdqa0drM0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3hzWWtzd1Z6aG9VR1J1YVhOMFV5MVFVR2xPUWswNWNrSkZVV0ZHYURSSVJ6bExVVkZzTkdVMlRGaDZSbE5oV0c5d016WmlWVGROYlUxUFFYQkdkbmRIWm05c01XRk1VMnMxUldsZllreHJaMjlyVWpsNVZHaDZabmd6YURNNE9XTkNUbmhyZFRndFpEZDBTRU5oT0daeFJUQnFZMncwVEVoa1FpMTRjREJ2VFhoNWJFY1NGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkR1JYWlhOMkpMWjB4VllVcGtibkpHVWxsc1ZFcE9hME4zVjA1Mzo0MmRiMTJlYQ",
       "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
       "company": "Netflix",
       "location": "New York, New York",
@@ -341,20 +341,33 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "NlJXMF9uTHJOc2RPcHBNbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmhKUW1GTE56VmpTSEp0YW00eWVHcFVNa04zTkRCR2RYSnFVRVpRY2xKeFF6Wk1Wa1k1Y25kNFJVaFZjR3RtWm14allsVjNSMms0UkRoWlRtTklOVjlrWDBGcmJtaGFYMFJZY1hOM2NuVnRXak52TUhSb2NIUTBibkZEUTJSdGNGUTRSVWQ2U1ZwUk1WUllkbGRPYUhSd2NFMVhZazlEYjBoV2NUaE5ZVk0xWlVScWIxTVNGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkSVJsaElXVGhpVlhWSFMzWnpkazluVkdaME9FZGhRWE5oYUdSUjowYzI3MDRhYQ",
-      "title": "Senior Data Scientist - GenAI",
-      "company": "CVS Health",
-      "location": "New York, New York",
+      "id": "RUp4eFI0R01Pdkp6aWRoU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEJ4V2psaGQwRjZSM2RyTTJFekxWRjBXblo1VTJoWlowcG5WbXgyTFROeFUwZDZibkZMVGtObllYbFViemREVGtoWlRXVTJTV3d0TW5VMFMwOUhjVUV6ZEV4TFRrMTJWa2xPTkdKV1RXeHplVVpHVERoV2MwaDJUamgxVld0dVJXVm9aWGxTYzFCVGVVeHZja1ZuYWxVeWRsUXhRbmxMUW0xcmMwdElWMmgxTVhSNmVWSVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkSWEwOWZXVVppZGtGSWMwcDFVa2RNVmtGWlNHTjVUbVZMZWtwbjo3ODlmOWExZQ",
+      "title": "Logistics Data Analyst",
+      "company": "Booz Allen Hamilton",
+      "location": "Wade, North Carolina",
       "posted_at": null,
-      "url": "https://jobs.cvshealth.com/us/en/job/R1056949/Senior-Data-Scientist-GenAI",
-      "source": "CVS Health Careers",
-      "role_category": "Data Scientist",
+      "url": "https://www.monster.com/job-openings/logistics-data-analyst-nc--07aec15b-3e8c-4ee2-83c9-7eb4a799cdb9",
+      "source": "Monster",
+      "role_category": "Data Analyst",
       "remote": false,
       "match_score": 8,
-      "sponsorship": "friendly"
+      "sponsorship": "no"
     },
     {
-      "id": "SlVySmF5cmppb21BeGUwTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa3RxT1hweVpVbDFXVzlZYlZjM05tMVhSRXcxZGs5T1lsSnVkbEppYUVaSU5rbGphRzR6UVVkWk9VOUJNMVZsVEZOUlZETjFka1p4VVZGUlZrMDVVRXAzZW5NNGMweHNjSHBPWjJwdFQyaFNRamhLWlZWdFJuZFVRMm8yT0dKVFoyeFVWak5mZEdwdWJFNVJkemRJTjBoVWEwVlhaV0p1ZDNGUWVqWk5kWGxNT1d4cVRWOFNGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkSFJqWnNUQzE1UzFjMGFIUnRSVFJzYkY5MWFHWlZWRmRIZW5sUjpiZDc4Mjg5NQ",
+      "id": "RUp4eFI0R01Pdkp6aWRoU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTFYU1dsNlpsaExRblZXWW10QlNVODFXWGt6Ukhoc2NqaEhXV1JRWDNwZlprZDBORFIxTkhOUlNVbFpjalUwZW5jeGJ5MDFOWFJtVjJ0c09UZEVSRUpDWW01dU1XeHRibXB1VjFneVFYcExNMGhQVmtreE9UaFBPVmRLTkVwa2JISkZWR28xVUhkNFFXdFNheTFSWlRKMmEwY3lUbU5IZWtkamNXUTFiVFpuWm1GeVRrUVNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkR1RXb3lXRE5qTFRGRmFtTk5iRTlYWmw4dFFrdEJiRFpTVFhGMzo3ODlmOWExZQ",
+      "title": "Logistics Data Analyst",
+      "company": "Booz Allen Hamilton",
+      "location": "Wade, North Carolina",
+      "posted_at": null,
+      "url": "https://www.monster.com/job-openings/logistics-data-analyst-nc--07aec15b-3e8c-4ee2-83c9-7eb4a799cdb9",
+      "source": "Monster",
+      "role_category": "Data Analyst",
+      "remote": false,
+      "match_score": 8,
+      "sponsorship": "no"
+    },
+    {
+      "id": "SlVySmF5cmppb21BeGUwTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTE1V1d0aGVsYzRjblY0TlhsSVQxTXRNMkYzVFZaMlVYTnFVV0pHTW5CNmMweHNWMXBRTldaNVlqaGtjV3N0ZUVoNFJDMXhlUzFuTjBaSlJWZDVWRlpZUWxaME5FMXFORTVKYzFOMFVHRm1NRE16ZURKbVkyZDRialZUVDNKSGJVbDVjRFkzYm1OR1ZGVmlPVnBLUWtkNlNHb3RZblpsVERWUlZFMWxkRXg0Wmw5UWIwUVNGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkSVdVNDVWRk4yYVdkUGVHVTVaa2d4ZEhsSlVFWnNTREptY1MxbjpiZDc4Mjg5NQ",
       "title": "Senior Associate, Data Scientist - Applied AI",
       "company": "Capital One",
       "location": "McLean, Virginia",
@@ -367,7 +380,33 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "aERWek9IZ2NOOHE5Wks3UkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGxmUkZOak4wODBWWEYxZG1aTk9IQTRhRk51ZHpCbE5HTjBUbkl0TjI4ellVZGFRWFpmUzAxbWVVbFZRbFphWlZad05sbHNZbk53ZUU4elJIVmFlbEozWjNKb1JYbGFURE52V0VZMFNWbFhTSGcyTWtoMVoxbEhWRmx6TUdKa04xSmhSek5hVkU1WmNHNU9VWGxFZFRFMVgzQm9WV05NTUdZeFFtRjZja3BEYmtnM1ozb1NGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkRmNVZElkMU5rUWs4dFRubDVVbXRXU1hGeVNXMUpZa04xZG5SMzoxMTA2YzI2NQ",
+      "id": "TVZVN2pXclhnZzh6em90N0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakYxZEhwbGFUaEdlVE5tT1VOdVdsVldYMjh5T0dwNFJXczFlR3N3TjNCZlExUmlSRXhZZVVWS1NqaDVhWGxqWWs1clpteFZUSFJtYm5Gb2IyUnZZaTFyTkMwMFVUVm5WbE42UVV3NUxXSmtRbG8wV0ROTWVpMWxjRFJLYVZOM1RubDRSbmwyZERKa1p6aFdNbEpSWkVkQlpERnJVSEJCTTBkWFVtZExSek5uVEc1aVJtVVNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSFVHdFRkSFk1U3pKQkxWZEJOM1JyZVhKemNISnhlSE5mV1dOQjo2NzUzOGNhNw",
+      "title": "Data Engineer",
+      "company": "Solventum",
+      "location": "",
+      "posted_at": null,
+      "url": "https://builtin.com/job/data-engineer/12608267",
+      "source": "Built In",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 7,
+      "sponsorship": "no"
+    },
+    {
+      "id": "TVZVN2pXclhnZzh6em90N0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVVJ5VDBORWRYVjZWVUpPU0RKVFIydFhSM1l4UzNsZlEyOVVaRlJoYldWaE5HWlpWMnhmTmxCUFYxUjBjVzFzTUVNdFJETjZlSFJCVGpKdVpWbE1UMDVDYnpOek5HazFVMlU1YTNkeU9GQlNVMkZ6VGpSS2JsZDZRbEp5VWtzeGJFdGFlakpzVkdkZk0waFZURzFTTFhkaWR6bFNka1pNUVVZMlUwYzJSUzFpU2xGTk5qSVNGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBoa1prRm9TalJwTjFWck1UWnBjRmxUTVhwV1V5MUlTM3BsUVZFOjY3NTM4Y2E3",
+      "title": "Data Engineer",
+      "company": "Solventum",
+      "location": "",
+      "posted_at": null,
+      "url": "https://builtin.com/job/data-engineer/12608267",
+      "source": "Built In",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 7,
+      "sponsorship": "no"
+    },
+    {
+      "id": "aERWek9IZ2NOOHE5Wks3UkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazUyWm5WUGFUaEphakJVYTJwdmNsVkdjelUwWWs5UGRURnhSM1I0TFdwaGMxcG1hMGMzZFRCVVdrMXNkVm96YTNKeWJua3hjMko2U0VadE5EVnRaRWd3V25OSWJsOURWRWd5ZHpCWWVscDZiMnhVWlVkU2RUUlFSWGhrUmtaRlMxVkdRa2hVY0ZKVFUwNXFWVWs1Y2kxYVV6ZzJVMmwxZWpWQlowcE1USEp3V0ZsVmRsWVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkSGEweFNVRkZUYUhsSVZUVnNORk0wUzFKek9WY3RVSFpxVTNoQjoxMTA2YzI2NQ",
       "title": "Palantir Developer/Data Analyst",
       "company": "Deloitte",
       "location": "Arlington, Virginia",
@@ -380,7 +419,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "dF9mX2JmSXkxR0xJekc0a0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTlCV2t0b1RWQmtVekJmVUdRM1VXNXBjRFZLVlZSS2JXRllhakExVEdkU1JITkRNRFZJVTJGME5WOXhUR05JYVV0amRXa3dTMGsyYWt0MlpqZEJiMjUxUWxnNWRHNXhWRGsxY0RneVdGVlNjbU5VT0MxWmJsOVFRVFozWWpWcFYzcFZhM0pMWTAxclRIazFSMWRsYVRoVGJtaE9WamR5VUdKWFdsRlphakl5WkV4blJHSVNGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkRlNWOXhPVE13U0RoT2RVOWpVRlZQUWtGSFRrMTJOSGcxWTFaQjphYWE3MGY1Yw",
+      "id": "dF9mX2JmSXkxR0xJekc0a0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXBwTlV4dFUwVXhZMmd4VmpCTk9TMHhiVlE0V0dodGNtZFVibmxrY1hnMlowWTJjVTVsV1Vac1VWWkdWa1JzVm5JemJtTkVTbVZDYzJabVZFVnpjMkpqTjJaNFRVeEJNV2RmY0d4cFJtSjFZWEF3TmxaTmNuQTFTRE5RTVdsS09FSXlkRmxPYkcxSmJUQkNYMWd0YzB0NlUyeHRSMkpwYVVoTVkwSmZRWEJ1Ym1rNVFrd1NGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkRlUwTTBXbHBTVmtONGJtdHpUek5PY3paNVRscHRhVGN0TlMxQjphYWE3MGY1Yw",
       "title": "Senior Associate, Data Analyst – Databricks, Power BI & Enterprise Analytics",
       "company": "KPMG US",
       "location": "Raleigh, North Carolina",
@@ -393,7 +432,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "aERWek9IZ2NOOHE5Wks3UkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV2hEWmtOTFNrODRVM2syYjB4RlNrZExOVkZtYURkTlZtOUVSREozZFU5alprRTFkRFJQUlZWQldrRXdkMEpDY0VWTmNuTkxUMDFNWTFSTllWaGplbFJOVm5sMlUyMUVkbVZpYUU5RWNtWnJOVzV1WTNWRFMybFpSRWN0T0dObGExRnVjemx4WldneFRIUnFZbFZ2UWxsQk1tTk5ZblZvYm00eFltODJSUzB6VEZNd1RUWVNGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkSGJXTkZlR05aUzNsTVRrZFJPVEUwZEVGUlh6TmhlazFXTVhoMzoxMTA2YzI2NQ",
+      "id": "aERWek9IZ2NOOHE5Wks3UkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXUzFIZVdablZWOUhOSFk1VjFOQlYzTjZTbmhmY0c1WmRqbEhhbWRHTmxsNGRrSmhTa2x2YjBORVpVWTRaMVpZV0ZBeU1HdEtSR28zYkVOck4xZE9TVU5zWm1KblZEZHNMUzFvYWtoclRVWTFUVWsxTTBOVU5HVnFOVzh5U2xSeGExZE5lakpyVld3elN6aHhURWw2TnkwM1dsOVliRUp5TFhkdmVUaGZaMDlwV2pKYVIwOFNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkSWIybHZkRGwwTmxGQk5XOVlPREZ3TmpGTmFHcEZjMVoxUjNCQjoxMTA2YzI2NQ",
       "title": "Palantir Developer/Data Analyst",
       "company": "Deloitte",
       "location": "Arlington, Virginia",
@@ -406,7 +445,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "dF9mX2JmSXkxR0xJekc0a0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXRGZVROaU1UTkdhak5pWVRCa1JHODFiRmd3UXpseWJHazNhazlTUVhFNVQxUjNNamx1UTFka2VIaERZbTl4ZVdWMk5sQjJRMlZMVlVSd1p6aFdjakpQTWtWakxWZEhjbmRaVTFOTVEzWTFTMnQ2WkVJdFJUVmliRXRZUkRCNFgycFZhR3BwWkRFM2FraDRSRGhvWnpCcVpVOXJXRTVwTjI5UGNuQkdTbGQ1U2paelZtNFNGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkSFVtRnVTemMyVUdNMldHZHBRMFp0TW1KckxYUjRkRzF5YjJoMzphYWE3MGY1Yw",
+      "id": "dF9mX2JmSXkxR0xJekc0a0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGREY1ZCTWQxOU5ZMHhSUmtKWlFURlFZVTQ0Y0RWNFpIbzJRblJtYlZkVWNrSkphV3hTWXpBemJYTnlNa3BxU0RCTGR6Rk5RVTVpTVdkRWMxWmhlWFkxYzNkbGJXTk1TbTUwZEdkd2FqazVSVkZxVkY5SVVFbDZkRVExWWpocWVYSnNjakZVZGtSdWNYbEROMGt6Y1haVlFrWm5WRWgzVEhkeFJtSlNTV3Q1TWxndFNGa1NGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkSFRVaFhUVEk1WmtKQmFEVTJjbWRsYkVob2JVOTVVVTkyT1hCbjphYWE3MGY1Yw",
       "title": "Senior Associate, Data Analyst – Databricks, Power BI & Enterprise Analytics",
       "company": "KPMG US",
       "location": "Raleigh, North Carolina",
@@ -419,7 +458,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "R0t1RlU4dVhzekwxUkFITEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxvU3pKSmJIVmFRMFEzTFVOTGJuSlViMkY2T1UxaVEzSllVVTVyUTJOa1gxVlFhazFuWDFkRlJHdHpZMm8zTWxKZlZXRlllblJZUzNWb1kzTldiM0pZYzB4VmFHeG5Sa0phTFhSRVMzUXRjR0p1ZVRCM1duaGFMVGhUTUZKWVVVZENkVXh0YWsxSFMzaFJWRXBRVEhsSVYyWXlYM0JrVm5Kb1oxZzBaVTE1ZDBwNFdXRVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkR1pXUTVibWR1VUdsSmFEQTFWR2RHYUY5UWJYUk1kazEwY2paQjo0OTI2OWI3Nw",
+      "id": "R0t1RlU4dVhzekwxUkFITEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFpHTms4eWR6RlVVMkZzVmtKSlYwUXRRazFSWTNnMVdYQldSV1p2YVRoMUxVNVViblZNT1ZOVlpYRmFjREZDZFhOeWNHUkdMVE52UW1velJuUm5iWEZRY2tadWQyMTRObE16VjJwdVYxVlFjVEJyWldGVU9ERXdSMnRGZEhSSVdtNTFVM0ExT1VGRVF6WmtPVWd0YUMxdWF6STVRazR5U0ZCWWFFMXFMVnBUYXpoVUxWOFNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkR1RFSjJOMGxSV20xU1NGaEtlVlJqUzBoVGVWRk1hRGRhWmt4bjo0OTI2OWI3Nw",
       "title": "Analytics Engineer 5 - Cloud Games Infrastructure Data Products",
       "company": "Netflix",
       "location": "",
@@ -432,20 +471,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "LVpMQnhxRW9DLU42SmpCSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkJ6V25sb1gwaDZPVFpPYUdsSmFqYzBjM0p4V0VjeU0wdG5iVzFZUmw5WmVETk1VMUZNVVhSa04ycDNWRmh1Y201ZmR6bHRRemRpYUVodlQzRldUMG8xUTJkcGVDMUhjRkkwU210VVdqSjJhMFpDYmtGb09VWlZTRTlEVEV4TlRYTjJUM0l5VTFwS05qQmZURGxIT0ZCU05HRTVaV3BsWTFCcWJWaE1OamhEU1VwUFlWUVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkR1VraFRjbXhwVEdaR1YyZHdaMVphTVdNeWJ6UndXVGx6ZW1SbjoyNWUyYWFhYg",
-      "title": "Forward Deployed Engineer - U.S. Government Analytics",
-      "company": "McKinsey & Company",
-      "location": "Summit, New Jersey",
-      "posted_at": null,
-      "url": "https://bandana.com/jobs/889b2d61-594d-4483-9b31-4f25e1c87d0e",
-      "source": "Bandana.com",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 7,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "YzlkSENqNmJSblRWdDV0WkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa05EVmxSd05tZHNUSFZFTW5KNVdISlNYMmxoWkVsUk1IcHZUamxZVmtkTll6RTRaVWxQUWxsYWIyNDVXWGRxYUhoMFEwaDRlR0kzZUY5WVNpMVpNVmRHY1c1UVlVRkhUWFpzVEZVeWFEbEtRbGszUzJwWFpqTmthWEI2UkZGS1FrZFdPV0V4VVZsZlZFVXdRVFpRY20xUWJrbE9SSGs1T0dwc1VucEZVSEpSYTFoSU1HMFNGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkR1VHTkNSbFYyVEc5NlowdHNVVVY1TjBSUWFEQnBObk0wWVVsMzo4NjA2MDQ2OQ",
+      "id": "YzlkSENqNmJSblRWdDV0WkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlUyVjFCYVNtTXpTVkpsYmsxRkxVZHVRM2hEVmxCZlNVMU9SRTlLTmtSQlgzazRWMVpHVjFkTVZHNHhUMHg0Tm5wRU4wVm9WakJXTVZwWVNsZFRSMEZyVERJMlFVdDFkMUJUZFVONmJrWlFWVlpDWmxVMWJFWXhhRlZKYUhCSVUwcENNVzVrTUVkdk5YbEdTRzVsT0hGVGNqWndUVFZaWWxjM1dtSmhZbFJwV0VoaFFXOFNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkRmNFaFliRFJHWTB0a1UwcDBYM1Z3WDB3Mk9UUlhUVEk0TVdSQjo4NjA2MDQ2OQ",
       "title": "Senior Data Scientist- Remote",
       "company": "IIIIIIUS",
       "location": "Reston, Virginia",
@@ -458,20 +484,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "YzlkSENqNmJSblRWdDV0WkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmhITm5ab1ZFWjZkRnBFVEdwa1pVTkpXbWswVUc5TU0xTjZUVzFXVHpGQ1gxUkdlR1Z6WjJKNFJFWXdUR0kzWDIxVFl6SmZMVXRTY1c4eVNXSjROM2haUWpoaWFtVllNMU01UzBGSFkySkRSMEZOU2xsa1UzQmFjMjVvZVZkTk1sQndla2x1T1VKV01WQjJjbFEzUVc0MFMxOVhiekJ3UVhZNVFWUTRXV1ZMVUVObmFtVVNGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkSU1uVjJTV0kxWkhjd09WWmZVM056TVZodGJqTlJaa294ZVZsQjo4NjA2MDQ2OQ",
-      "title": "Senior Data Scientist- Remote",
-      "company": "IIIIIIUS",
-      "location": "Reston, Virginia",
-      "posted_at": null,
-      "url": "https://careers.icf.com/us/en/job/R2603958/Senior-Data-Scientist-Remote",
-      "source": "ICF Career",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 6,
-      "sponsorship": "no"
-    },
-    {
-      "id": "NTkyajlicm5LOG1SZTM4YUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalZoWVhORmRXOWpTMmxKV205TlFteDJPRTVxWldORFgxQlRkSE52YkRsMFkwYzNVbFZIWWtaSFFrSnNNR3RxYzNoSWNqQm1SMDk2TlZWNWJYUkpkVzEzUW1SUVUwczRlSFJsVnpkalRHZEZMV2w1YTNwRmJsUkVURFZTVkRaME0zTXpNRXAwVlVKVmJqbHlYMkp4YjFGUmVYRlZjV3hOY1ZNeVgwZFpTMmczUlRVelRGRVNGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkSE5HWTBXRWhMYW1sRlZFOUdaVGxwUTFWbGFGOXVSRFpaWkdGbjpmYmRkZWZkNQ",
+      "id": "NTkyajlicm5LOG1SZTM4YUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazEyZDNOelNGQmFOa2c0YUV0eFRpMVNaVGRhZEcwelJYTlVRVTlIUmxveGFXMVFlRXBFVkVSNlJreFhheTFNTTBOU09GVllSRzh4VVRsVGVISjFiMnBWYVVWWVowaHllbGhNWDI5cExXeE1SV3RrUmpFNFNGcEhPVkZvVW5Wc1RXZFlNbWt4VDBKRmVtcENNVXRaV21VdGNGRXlXazVoT0hoTWJ6Unhja0Z5UlV0MUxXc1NGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkSWJWa3pWbkp3YlhoWlNYWlpXV2hGT1U5dGFUVkhRV3BzVjJaQjpmYmRkZWZkNQ",
       "title": "Data Scientist-Medicare Part D & Market Access",
       "company": "ADVI Health LLC",
       "location": "Washington, District of Columbia",
@@ -484,43 +497,43 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "QlNkRmhjZUJRUEQ4TzhOSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWhDYnpZMlZVcFNaa3M0ZEhwcVZVaDJjak0xZUhKSlRtZHBkbXR6ZW1aTlpVbGZWVkV0UmxWaFptdGZXbVZrZVVOcVlUZFpWMGR4ZVhCTmNXSTNWMWxWVFhsZlkwUkpTalZ4VTFKVmVsYzFZV1pyWkRkb1pscGpaRWhHTldWTVpFcHhMVTk1YW1oQmIzcG9OMkpMT0ZCNGNIZDNXRzVTYkZKSU1HWkpPVEZWVlZCU2NYY1NGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkRlkyMXlNekpwWkhCTWFESTRjRVE0VEhSMVlWZ3RUVGt4VG1sUjphNmM3ZDI2MA",
-      "title": "Machine Learning AI Engineer @ 100% REMOTE - W2 Only",
-      "company": "HYR GLOBAL SOURCE INC",
-      "location": "",
+      "id": "YzlkSENqNmJSblRWdDV0WkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmhDU2pJemJ6TXRhMDltTlhGc00zcFlXRll0UW5SMVMyWTJUVlZXWW1JeWJXTlZhazFWU0hveWRtTnhlbDlYY1hCdmVVcElYM3BQVm01TFFscGtRelJaZDI5NFZVVnhWWFpUY21GcmFsZHRTbk53UW5STlZrWXRaMTlpVEhjMU9GZFJOek41U1ZWVExVUmxYM1IzVkZCcVIyZDNjM0F3UjNWeVJFdHRkMnBLUlhkSU0yb1NGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkSFVVaHFiazlRYUcwNFJrMU5ZV05JWDJ0aVJsOVdYMDg0UlRCUjo4NjA2MDQ2OQ",
+      "title": "Senior Data Scientist- Remote",
+      "company": "IIIIIIUS",
+      "location": "Reston, Virginia",
       "posted_at": null,
-      "url": "https://www.adzuna.com/details/5987223309",
-      "source": "Adzuna",
-      "role_category": "ML Engineer",
-      "remote": false,
-      "match_score": 6,
-      "sponsorship": "no"
-    },
-    {
-      "id": "QlNkRmhjZUJRUEQ4TzhOSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlZRYjNKV2VVWTJOa1JXY1RoMVVXc3djMlZaV0hkc05FOUlNVmhYWjFWVFVVaFlWVzUxZFhCUFJETjVNM0ZDUkRWT1gxOVZha3BMWTI1T1dYSjNhWGxSY1hvMlNtcFZXRWh0VDJkS1JuWTNUWFJqT0RrMVVXb3RjR1kyU2twalRraGpkVzl2Y2toV1EwTTRORkpNU2tkeWVrNWtTemxMZUdGQ2IxRk5kekJpY1c0eU1XNFNGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkRlUxOUNNRkI0ZEZsUmJWTnZka2x1YUZaTVYwaHZaVEpVUkRKQjphNmM3ZDI2MA",
-      "title": "Machine Learning AI Engineer @ 100% REMOTE - W2 Only",
-      "company": "HYR GLOBAL SOURCE INC",
-      "location": "",
-      "posted_at": null,
-      "url": "https://www.adzuna.com/details/5987223309",
-      "source": "Adzuna",
-      "role_category": "ML Engineer",
-      "remote": false,
-      "match_score": 6,
-      "sponsorship": "no"
-    },
-    {
-      "id": "WGJOd0U4SnlxT3Q3T25KZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmhYYUd3eVdUVmtWelprUnpkMFdEZFBhRzlwVGs5dmQyZFpRVXByY2pRNU1IaE1hbTFoV2tSU1dEQktkbTlyUTFsTVdGb3RWR1JpTWt4WVYyZzFTa1JaUzFRd1kwaGlhemRYZW5CdGJYQXlVR0Y0YWtSV2VHSTROMloyY0RCbVVsRlJXbVl5V2pGQlkyaE1TelpqY1dGNGFIRXdVVkZJT1hWWVgxaGlSRWRFVVdVMmQwd1NGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkSVZVOWFNbXd4U0ZSNk16Z3lWRmRmVFc5UmRHODRWVFV4VVhCQjpmY2VhZWZmNg",
-      "title": "Associate Data Scientist",
-      "company": "Gartner Careers",
-      "location": "Arlington, Virginia",
-      "posted_at": null,
-      "url": "https://jobs.gartner.com/jobs/job/109825-associate-data-scientist/",
-      "source": "Gartner Careers",
+      "url": "https://careers.icf.com/us/en/job/R2603958/Senior-Data-Scientist-Remote",
+      "source": "ICF Career",
       "role_category": "Data Scientist",
       "remote": false,
-      "match_score": 5,
-      "sponsorship": "friendly"
+      "match_score": 6,
+      "sponsorship": "no"
+    },
+    {
+      "id": "QlNkRmhjZUJRUEQ4TzhOSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEJtWDNOSU9YaEZUbFUwV1RScExURnlVME5qYzBsbVFqQlFObmMyT0U5bll6TTNYMlJOUzJ4SVNFVnJSV05aZW0xWk5WRjJVakpaYnpBdFR6VmxaSE5aYlRSd1RIRllVbmxoWVZkQ1RtcFpVbVZuVkdKVlFWSTRaRUYxV1dKU1RUZ3daMGR0TFRSWFl6TjNMVVF0ZVd0dFlrRnlibFZoV1ZoMVZYRlZVMWhOY0dvd1VtOFNGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkRk5qVmllREJCWDBaNU1WVnVNbFJhYkZjek5uRXdXVlpWT0cxUjphNmM3ZDI2MA",
+      "title": "Machine Learning AI Engineer @ 100% REMOTE - W2 Only",
+      "company": "HYR GLOBAL SOURCE INC",
+      "location": "",
+      "posted_at": null,
+      "url": "https://www.adzuna.com/details/5987223309",
+      "source": "Adzuna",
+      "role_category": "ML Engineer",
+      "remote": false,
+      "match_score": 6,
+      "sponsorship": "no"
+    },
+    {
+      "id": "QlNkRmhjZUJRUEQ4TzhOSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEUyYTNOU1ZpMXNTV3hUUlVwa2JWSlVVMHhvVG0wNFpVdGFVVlZ2UkZSQ1RtTnRkR0ZPYjI5RVYyazJRMHBYU1U1c1FtUnJVMkY2V21kR1Vrb3pNVWQwUWpaS2VIbG9VMUJrU1dkTFFreFZlalYzYTBoa1IyaE9Wek5MWmtGUWFuTm1RamR1UTNocGVsRm5ZVjh0YkdwSFdqZHBUMWRQYVV4alVHOUxPRE14UmxvMFVVd1NGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkR2RVTXRUbEZxT1hKWlJVTmtaaTFyZWsxd2JrVmlNbEJEYmxCQjphNmM3ZDI2MA",
+      "title": "Machine Learning AI Engineer @ 100% REMOTE - W2 Only",
+      "company": "HYR GLOBAL SOURCE INC",
+      "location": "",
+      "posted_at": null,
+      "url": "https://www.adzuna.com/details/5987223309",
+      "source": "Adzuna",
+      "role_category": "ML Engineer",
+      "remote": false,
+      "match_score": 6,
+      "sponsorship": "no"
     },
     {
       "id": "RjRuMW5ySDBjSlBFbEZaYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVpVY1MxdVVXOU9XSGw0WTE5RlYyVTNiMWRhVHpOVWFrVkNaaTFwYldseGRHRnZSSGhtTTIxYWFFWkVWVjh3WVhSNVFrTnFWVWh5TTNsdlZWaHVNVE5WU0ZKdVNWbEtXR1YyU0RkWmVYcFRVRGxYV2tSMlpVZGphbHBXWjNadVNWSnpSakpmZFRCZlJGZERNR2x6VEhSUlYwMWxiVUZGYzJjMlJHcE9PWEZLWjFsVFIyMFNGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkR2IzQnFjR2x5Wm01ZlZVSXphMEZ4YWs1UFp6Sm9iM1Y2UlhGMzo1NmM5ZTY5NA",
@@ -530,19 +543,6 @@
       "posted_at": null,
       "url": "https://app.joinhandshake.com/public/jobs/12107624",
       "source": "Handshake",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 5,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "WGJOd0U4SnlxT3Q3T25KZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFY2ZGpReWNrTkxhRWwyUXpJMmF6aG1kR0ZCVW5weE5tdzRjRzh3UTJOV2JFSTBTbXhLY0VvdFdURlJkbEpYWkdSUWVGUXRORVo1TXpoV01taHVlV1UwV1ROM1kwcGxVRU5LVDJsT01YWllVQzFoVlZWdE9XVnpSbDlZYjFkSlowbDZOVlUxYWw5RGFUVlJObTlWVGxCMVIwSTFhWGxGVWtabVozSTJXRU5GUkdsS2NFNFNGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkRlVsZDNlV2xFU2pKaFVFaGhXSFU1TlMwdE1XOVJiRXRNTmxkUjpmY2VhZWZmNg",
-      "title": "Associate Data Scientist",
-      "company": "Gartner Careers",
-      "location": "Arlington, Virginia",
-      "posted_at": null,
-      "url": "https://jobs.gartner.com/jobs/job/109825-associate-data-scientist/",
-      "source": "Gartner Careers",
       "role_category": "Data Scientist",
       "remote": false,
       "match_score": 5,
@@ -562,7 +562,20 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "Q0ZfR3NfRVVwcGVYemM4a0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1pPUTFCdE4zZEJOMmMxYlRSb1h6bHJVV1Z2UW5JeFlXOTVhbHBoZW1RNFkxQnNlbEpCV2t0TldHdE1hM3A2YVVRMlNVZHpieTFLVGtsdGIxaFdaSFpTYzBsWFVtRkxUV2xITlVFNFJVaE9kV00xYUdkbGRWSjJTRmhIVUZwR1ZsSlpkMEpRVjBSTlZIZFNSVXRJVVhaa1QwMVFWSGxKYjFwblRuTkpiSEJMYzJSUE1EVVNGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkR1FtdEpXVmQwT0hCUmRIWXlNVmM0UVdObFZUZGhWazFMZVVkbjpmMjhhN2I2YQ",
+      "id": "WGJOd0U4SnlxT3Q3T25KZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUZKVnkxVlZEWnNlbmhWYm5WV05XTkdXbXAwZVhnMFpHWXhXRzlQV25aU1NVWlFPRlZWUzNOUllqQnFXR3BqVDBnelVsZzVNbWMyU1dsTlFuVjFWR05wVVhGcldVSkpOakp0WDFwdVNuWjNVbWhKZEUxaVdIRjJZVk51VUVSeVZWUmpWV1JGU25NNGIxOWphRE5SYlVFM1RqTXdPRE5PYnpkM1JFcDVjV1ZCZEdzMWExVVNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkSFFWWldZMHBPU0hnd015MUhVVzFSWTFwa2QzYzNVQzFTYkdGQjpmY2VhZWZmNg",
+      "title": "Associate Data Scientist",
+      "company": "Gartner Careers",
+      "location": "Arlington, Virginia",
+      "posted_at": null,
+      "url": "https://jobs.gartner.com/jobs/job/109825-associate-data-scientist/",
+      "source": "Gartner Careers",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "Q0ZfR3NfRVVwcGVYemM4a0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVE5OUWxSU1MyOTRRMjVvYTFGVFVsUklaMDlFVG5wUllUSjVjVVJtTFhCakxURm5TVVJoTTJWUmJHaHhPRWxmVldOTGVreHRVa1pWV25wQ2JXVnNjWGx2VG1ZMVRuaEtOMVpZWDI1eGJUTlNPRXBIY2t0U016RmtWak10YURocmJuWm1YeTExZEZoRmFVWTRhbk5EYUMxRlJrdGxZVU5qUzJzM1NEWTFUMVIyTVd4d1EyTVNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkSWFsaFVTMGRFTTFCc2RuVmxhVmxtZFUxS1NWQXhZakUxTUdSQjpmMjhhN2I2YQ",
       "title": "Data Scientist, Mid",
       "company": "Castalia Systems",
       "location": "Chantilly, Virginia",
@@ -575,7 +588,85 @@
       "sponsorship": "no"
     },
     {
-      "id": "QXpnMi1aS1NHN3ZGSHlBNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEZWZEhWa1pVTTFOVWN4V0ZWRmVFNDNlR0YzUjNOclpFTm5jMGhHYkROVk5HUkVVMGRMZDFnME5uVnJUSFpXVXpkUVkwOU1UemRLWm05eVZYcFdRbFJ5WjBKRGNIbHJVM2RVU21aQ1dYWlpUMEpPTnpkeWEyRnBhbFpIUTJWcVNsRnhiRXRvUzBvM2VGVnpVVVZQTjA1M2RHOUtlazlKTmt4bVFVcFRRVkJLVTFwa1Ywb1NGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkSE5rOUhNMnBSTW5acWFFRXlNV0p4Vmw4elpXdGFMWEV3U2tsMzowNmU3NGM3MA",
+      "id": "REZ0elpvaGxaUFRfUXdHMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVFV4TlU1VGJtTkdTRUp5VmpCMVQwWXlhRWRCY2tkbmJXNVdTekU0V2psemRHOXpVV1YwTFc5RFlXVk9RVnA1TFdobWFFcGhOV2RzUlc1S2RVRmtWVkpHZUdWVFJVeHBSbVpvZGs1elFsOXNlRXN3UWt4cE1YaERlVTl6VlhOaE5GOWhiMlZVVW5KM1YwazNSelJ1UW10NVFtRTRRbFV4YmpaVVJ6SnNhbVI0WVdocldqVVNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkSE5GTlhTRmhJYjBGRFIyVTRXRjlETUdaNFYwSnZMWFpWUzNGbjoxOTEyM2M3Mw",
+      "title": "Data Scientist - Senior Associate in Home Lending Decision Science",
+      "company": "JPMorgan Chase",
+      "location": "Grandview Heights, Ohio",
+      "posted_at": null,
+      "url": "https://www.adzuna.com/details/5988101564",
+      "source": "Adzuna",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "WGJOd0U4SnlxT3Q3T25KZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE14VTFBeVNrUnFRVmxmZFZwQ1prTlNTVkJaV21oTmFDMXBNbVJPYTJ0NWRGRnVTall3VEVWUGVYRm9NRzUyVlc1bE1tSkVNazFFUlcxd1MyVlVRVmhpYlRjdGFIZExWbmd0ZERKSGF6Wk9WbE0xV0doc1ptWldTbWhLWTBsMWFuRmpOSGswU1ZBdE5VRkpVa1I2ZVZOWE1uZFJiRVp3Y3pScFMyWnFTbWhmUlZCRFVqSVNGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkRlUzSnpUQzB0ZWpVMVFXbGZYekZLVkU5WFdXUnBPRlZOTm0xQjpmY2VhZWZmNg",
+      "title": "Associate Data Scientist",
+      "company": "Gartner Careers",
+      "location": "Arlington, Virginia",
+      "posted_at": null,
+      "url": "https://jobs.gartner.com/jobs/job/109825-associate-data-scientist/",
+      "source": "Gartner Careers",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "REZ0elpvaGxaUFRfUXdHMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTFzVkRCUk1XTlJNV3hYVDFwMmFUaGFWRkZYZFUxVGJUYzVOVFpRU0VsRlQzWXllbm94TURVNVEwMDRSMEZQYTBodmRrSjRielIzYTJ4VlRtSlNObll4ZEdsbmRWUllXbWR6TVhvM00yRk5lUzF1Ukcxb05FZHVNbGxxTVhGalYwVlljMVJOUTBwTWFrcDRkWGwwWHpKVE55MTRlR05YZGtad2RFWktNMVJWUTNJeGJXZ1NGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkSE9FSk9SM1V3YTNSZmJrYzFhV3B0VG1ka2QzVjBOa2hNUWtWbjoxOTEyM2M3Mw",
+      "title": "Data Scientist - Senior Associate in Home Lending Decision Science",
+      "company": "JPMorgan Chase",
+      "location": "Grandview Heights, Ohio",
+      "posted_at": null,
+      "url": "https://www.adzuna.com/details/5988101564",
+      "source": "Adzuna",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "RjRuMW5ySDBjSlBFbEZaYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGhCVlU1TGIyVnFkVmMxTkcxcVFWOWpkRlZKZDNwS1ZVNW1YMGcyVVhad09XVnJRVGxyYmtWRWQyMDBPVWRYTkZsa1EyOTZXV2RtVDBodWJYZDNTblZ5VFhZdFlVaGxhVUpXYUhodk9YRm1UbTB3ZDNoeVRXOXlRVGd6TURWNFZUZEhVell5V21ZelYyRkNObWt6V0Y5VlQwOW9RbmxEWldSZk9XdG9jSE01YkdwbFNUa1NGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkSVptZFJhVGcwUW5wNk5uaGtaV1JZVm1OVVVuZDNiVTlmTUd4bjo1NmM5ZTY5NA",
+      "title": "FUL - Data Scientist",
+      "company": "US Gov Early Careers",
+      "location": "Lakewood, Colorado",
+      "posted_at": null,
+      "url": "https://app.joinhandshake.com/public/jobs/12107624",
+      "source": "Handshake",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "UjVEU3hWRVp4aVlUZG5SREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkJFUkRGMGJWSmxPRzh6V1RoVVRWSlVjWGhxVmtsUE9VOXBNemRtWlROMFYwOUNXV1ozY0RsdGFsVnJSalJSTUVsUFJqaFZhMU54UkROMVRrNXlVblZwZVRWSlYwcDFaMDgxY21JME9UTkZNVk4yY2xocE1FWnlVVlJzTm1GblQxSlJhRFp2T0ZObFJtRnBWa05LUzJGcE1HTXlUV1ZmZW5wWFRqaFplV2RVUzJOWWIyNFNGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSFgyUmxUM1JVVUd4RGNsbE9lR3h6VWtSUlJIQlFiWFIzTFRWUjo1N2RiYjViNw",
+      "title": "Data Engineer - Elastic Technologies",
+      "company": "BOOZ, ALLEN & HAMILTON, INC.",
+      "location": "Davidsonville, Maryland",
+      "posted_at": null,
+      "url": "https://salutemyjob.com/jobs/data-engineer-elastic-technologies-davidsonville-maryland/3093376622-2/",
+      "source": "SaluteMyJob",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "no"
+    },
+    {
+      "id": "UjVEU3hWRVp4aVlUZG5SREFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZbEJmVVdwNE5uTm5jbEZGUkhSUVYwZDJka0pRWkZsRGNsaE9VMjlPUTJkT1ZVZFNlRWd5Y1d0NmRHeFNPVVkwY1ZoaWREQjFja3N5VWkxVE1IbHVaV1pIZG1acVRXVlJRbWRYU0VJNWJERjBUbXQwWW1GVlJscEZRVGxvWVZsSk9VNU1ZM2xhVW1WNmMwZHhVR3hzYUZaVWJYaHJTVFUzUzBaclQxQnRSRXB2Y2pCR1duY1NGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBWUUxWVXRhekEyZG5WQ056WlNabFV5WWw5ZlEyWmZjemhhUldjOjU3ZGJiNWI3",
+      "title": "Data Engineer - Elastic Technologies",
+      "company": "BOOZ, ALLEN & HAMILTON, INC.",
+      "location": "Davidsonville, Maryland",
+      "posted_at": null,
+      "url": "https://salutemyjob.com/jobs/data-engineer-elastic-technologies-davidsonville-maryland/3093376622-2/",
+      "source": "SaluteMyJob",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "no"
+    },
+    {
+      "id": "QXpnMi1aS1NHN3ZGSHlBNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGhEWkY5TGEyMVFXa0UyZDNScFdIRXdiVXBNYW1SVE9EZDNUMEZIWVdWMVlVVjBNbk5JZFVSd1psSndZekZCZVVaNU1UUkRNMmRHVkMxVVpGTktObkZaV2pOWVZHZDZjREpoVm5aZmFsOTNaREpKWDB4ME1FaHJVRU5STjAxUVNWTkZTazFuVldaUWJWUm1Sa0ZsZEZKYVNIRmllbGd3WWtWcFh6TllVbU5LYmtGRFZuUVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkRlR6Z3djMUUxU2tWcGNrMHRiRmh2VWtKQlFuRnZUV1JpV1ZkQjowNmU3NGM3MA",
       "title": "Data Analyst I Remote / Telecommute Jobs",
       "company": "Knowledge Management, Inc. (KMI)",
       "location": "",
@@ -588,7 +679,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "QXpnMi1aS1NHN3ZGSHlBNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTVRVERWbmVUVnFXbWhHVFhSMFYydEhObm8zTWpRNU16Z3pWelp2UkdkcUxTMW5Rak5OT0RRMFQzWllTRWhOVWtOMlRVdHZiVEoyUVRkak1sSldVRE50YkdkMGRHVm5hbXBwVDNweU9XNXVhVk5WVFZWdExXbzFVM1pSUlRWSE9HWTBWRGwyT1dsQlozQXdSR0pVVDNaVVZHZFVZbEp4Y0dKNk5XTnhaRk5LT1dsR1dHMFNGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkRmJrSk5aV1JoY2t3MmRuZE1URWRFU0c4dE4yZENSMW8wWDJOMzowNmU3NGM3MA",
+      "id": "QXpnMi1aS1NHN3ZGSHlBNUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVpWVVZObWIzUjNTVGRTY2twaFVtaEpkVEZMTjJSalNYUlhaRmxpU1dvdFdGOU5RMWRoWkhGMFIwWTFlRGRaYzNrM1Fqa3lWV1ZQYkdsRE4yNVpaVk5LVGtkR2QyeDNPVU41VG0xb1QzWTVWek5JVkVwMGMzbHBZbUpTU2t0d1RFazJWM2xVVUd4S2FXVnBPSGt6TjFsNE9HWkpRMnc1WkdOc1FtRlhZamhuYVRaUFZVZ1NGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkRlpGbGxaVzlFY1VodU1uZzRWVTl1TkUxTVgxZFNVMlZmYXpWbjowNmU3NGM3MA",
       "title": "Data Analyst I Remote / Telecommute Jobs",
       "company": "Knowledge Management, Inc. (KMI)",
       "location": "",
@@ -601,7 +692,7 @@
       "sponsorship": "no"
     },
     {
-      "id": "cHRrX1cwYWM0UGFfTWQtSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWxrVFU1Rk9HNVJTbEpMUnpkaU1IUkhWR3RrY0hJMlpsWlZTRjlOTFZwMVgzb3phVTFzYW05UlFUWjFWR1Z3UnpjeFVqa3RUbWhZYWtkUE5ERkxTekpVTjJSaVlVZzNWa05WVG1WS1h6WlRTbVZyUlMxclQyMUZVRXQxYmpCSWRERk5Wa3d0V0hsdlNURXRNVFY2VkhWQlEwWkpOV2x4Y21oNWQyVTNlWE5HWmpseGVXUVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkSGNsZENOalJuUkhGYVlVaG9VVkpaZFhObU9FUnNjMnBGVFRKUjpjMzhlOWM5NQ",
+      "id": "cHRrX1cwYWM0UGFfTWQtSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkZxTWtWTmVYSkpkM1pSVlZsdWNXVnRaRGRXTURremRrRjVWM010V0dKSFZGTTBZbEpuTUdnMmFuQlRkamgzTFdOWVdHOU9hbTR6UkhGd2IxWmpjMUpaTTB4d1pIVkxhakJWY1hjeFZUUm1SbUZxY2poNFNVNHRORVZWU0hWc00zTm5aa0pKTFU4eGJuY3RYM3BPTTFKV2IwdFRaRFJLYlVScmQxQjVXV1YyTm5WdVJuY1NGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkR04xZDNaWGxJVlRWamFIZzVaMVY2TWtwdmFHeHVOV0ZIWWtSQjpjMzhlOWM5NQ",
       "title": "Analytics Engineer (AI & Automation) - Contract",
       "company": "ISI Enterprises",
       "location": "Herndon, Virginia",
@@ -614,7 +705,33 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "OXhBaWRGN1BwcmVLZTRNOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1pzZG10RWVXRkZORGhUWDI1UE5sQjVOVU0wTkhKMFYyTnlPRFY0TVdaeE9HRnNNbFJRWkRobGREa3pWbUZZUkV4TGVqQjBWbUp1ZG5GemExaHFUVEp4VDJKa00ybzJRMmRYUjNsSVRVSnBRbVk0VGpCTWJXaEdTMFpHTFc1MVVGaElkV2hHZUcxWGIybzBUbkUwY200M1dHaE5abHBTYWpBd1NqTlVlazEzVWpReFlrY1NGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkRk0zVnBjVWRmZUdsWldESllVVEZMWTI1MU5UTlBXVmRhVTBwUjo5OTQ5MTg0NA",
+      "id": "TDQyOHdlTXNrR0hjWVJmSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbDkwYUZObFJrbG1UMnB0UmpCblozVk9ZVzEyV2tWMFZHaHlNV05qVEY5Wk0zZzVXWEV5ZFZKbE5reE5hVTQ1V0VoYWVtOU9VVEYxUlZkYVNuWjFXVEZJUzFoVFdVRlBTRzU2WldGdFFsQjZXVmxNTkVwc01XRlhWV010UW5WWldtUnVhVXBoU2xGWlpVbHJhbkowWjJZMk1YSTFjMVJwV1dSVVdFUnNOMEZYVFZFeGNUQVNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkR1ZHdFJiSGR5WDNZNFpHVlZjMU10TnpkRWNFVldSMGxuVVVSQjowZDdmMDc5NQ",
+      "title": "Analytics Engineer (Regulatory Reporting) (Fully Remote)",
+      "company": "Finom",
+      "location": "",
+      "posted_at": null,
+      "url": "https://www.jobleads.com/us/job/analytics-engineer-regulatory-reporting-fully-remote--united-states--eb720314a023ccd97ec7a035ea0ecb2ca",
+      "source": "JobLeads",
+      "role_category": "Data Engineer",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "N2FTcnVsbzZxVEhlVHBUc0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGt4V0U5U1pVaEVaR2d6TWtWWVJrcEhTek5NUnpsU2RFTlNObE55V1hsMFFUTlFiM0JCYzFnek1rRnVTMmx4TlZoa1NFMXFUMHd3Y1U5YVNHNU9RVlZUVXpabFJVTjZiVkV5T1c0eWJXRk9jSG95Y3pSVk9FNVdVMlZSWVd4a2RIaEhPVVZoWnpjNVVFZFFWWGg2VlhKdlNGUlNUbVZpZUU1blkxOUJNRFpwTUhGSVpqRVNGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkSFQweERUelJaY1hvNFFsTnNaSEpGZWsxSFIwNUlhbEprTlZkUjo3N2JlMmNjMQ",
+      "title": "Applied Scientist II - Agentic Experiences",
+      "company": "Expedia Group",
+      "location": "Seattle, Washington",
+      "posted_at": null,
+      "url": "https://careers.expediagroup.com/job/applied-scientist-ii-agentic-experiences/seattle-wa/R-109446/",
+      "source": "Expedia Group | Careers",
+      "role_category": "ML Engineer",
+      "remote": false,
+      "match_score": 5,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "OXhBaWRGN1BwcmVLZTRNOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUpWTmxaRGJrZDZRMnhQWVU5UlVEZENhblJyZGtNd2EyUXlkbU5rU25wM2JucHhPRE5tVG10TVpHdEZhVXRPTFVsQmRVeG1UV3h6YTJ0WVJURnhhVmREUVRsRU1qaDFSRnB2VUUxR2JXeENOekZGYXpCbVkwVm1ia0ZIVTNKRGMwaFBOall6UVdWelEzbEdOa3hWVmpoeFN6WmlabmhsYkd0d1VIVTRaVEpmVEU5R1ZWRVNGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkSFdVZFBjRnAzUTNrMlV6Uk5jUzFaUXpBMVZHNTVUVTVCYldWQjo5OTQ5MTg0NA",
       "title": "Applied Scientist III - Customer Lifetime Value",
       "company": "Expedia Group",
       "location": "Austin, Texas",
@@ -627,7 +744,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "Wk9rMDd0VkRlTGQ3cS1BbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGhRYjBreGQzUjNUMkpRZURaVmRVTmhXSHB2TkVSVkxUTkllRFZCWDI5a1VVVlRZVTVWZFZkcE5HWmxaMWxGVUUxcVpuUXdTVk5MVlhRMkxWQllZVnBXWlVZM2VubGFhM1JNZG5KU1NFbHVVRTQwYkRoUVRYUkpka05PY1ZVelNVbDZkazFuU2s5aGFGaE5iRXhNYzNGbk0ycGhhVEJ3YUhka1RVbFRlbEI2ZVZodlFWb1NGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkR2NXMUZUbWxOZUhoUGRtWXhaM0ZaWm14U1RsQjJTRWhEVW1KUjo3MjBjOTk5ZQ",
+      "id": "Wk9rMDd0VkRlTGQ3cS1BbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2RDYTE5MlJWUktVRVV3Ym1ZeGEwMUpSbXMwTVROQk9XNW5WREk0VXpock1XcEVTa2t3U0Raek5tVnlXRzAzZFhoeWRFaE1Na2RKVTA1T2IycENPVXBVU21KTGRHRTJlVFJqZVROUWRuQnFiMk4wZERCWVdpMXNabFU0YUZNelpqbHFMVXRYWlRFemFGTXhZalpTVTJkcmEwZzFRbXRoV2xKak9WVXdNbGhXUVZveGFYWVNGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkSFlYaDBXRk16YkRadk9HSlljMjVrTVU5a00wbDZkRmxwZFVWbjo3MjBjOTk5ZQ",
       "title": "Senior AI Data Scientist/ Statistician",
       "company": "Merck & Co.",
       "location": "",
@@ -640,7 +757,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "OExwckZnVlF6aGN3V0E1REFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVZXVVc1SExVVm1RVlUxVkZkNU5WTnJZekZmVDBWaGMzWnBSbTE1VUhKRVp6ZG9ZblJ0Y0dvMVRYQkNTazFZUlhod1N6VmpaRGxGWnpCamRsTjZkMUJTVUVwVmIyVnVUR1ZRZFROcmIyWlVXRkJ3V1dOaE1rWkthRTE1YWkxclFrUnhRelpYTjE5YVMzaHZOa3BUYW5kMlMySTRPRkpDY0doT1kwNTZSVEIxWHpCcVIxb1NGME5UT0ZSaE9WZERUalpQY0RWT2IxQXdObVpmTmtGVkdpSkJTRTR3UlRkSGVWTjFVVjh6YUdWTGNXdFRaek5ZWkRWVFJFbElhVWcwZERWbjo1NjBmNzVjOQ",
+      "id": "OExwckZnVlF6aGN3V0E1REFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2w2U25sWlNuRjZNVmxrZGxaclkwMHhVREUyT1d0M05EY3hUM0pWZFhWYVpIbGphbEI1ZGpCa2IzZDJiMGRNUlRCS1EydG9Oak0zWkZFMFNuZzJRbkJZVHpSdkxXcGlhMVZCWXpOcFZrcHhaaTFpUmxFMk1UWklhekE1WDNCall6QTJhRFJqYUZCeWVqTkJWRU5mUzIxdFNVVnZTUzA1VG1SNlFrdFhhakp4TUVGNGExa1NGMU16TUZWaE5FZEJUall5WlRWT2IxQndjbFI0ZFZGWkdpSkJTRTR3UlRkRlQydFlaSGxRUzFaUVR6QXphVWxoZWxoVU5ITnRaMnRRWlZCbjo1NjBmNzVjOQ",
       "title": "Data Scientist – Predictive Analytics for Marketing",
       "company": "DataLab USA",
       "location": "Germantown, Maryland",
@@ -653,7 +770,20 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "Wk9rMDd0VkRlTGQ3cS1BbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RhUkdKVGMxWnhVRXhYYzBwaVZVdFZTek01WDBaRloyMHlWRFJJV0UxTmR6YzRSMDUzYW0weGVGcFBVblJ1Y1VwUE9GVmtMV3BmY1VWTFNXZEpiMWxVY1haNFJVRm9ORmN0YjJaWk1IVk5hMnBTWWtaV1FWZDFUV2hyTURKR1FsbEZYM2RFZUhScU5IZENhV1JoWkMxbFowOWlMWHBMWjJoMGIyUjZaVFEyZDJ4UldXa1NGME5wT0ZSaE5XbE9UWEUzV1RWT2IxQXljVWRzTFZFNEdpSkJTRTR3UlRkR1EyNW5WbEpSWVRadk1XVTNWSFZpUkUxdGFFOXFXbEJFZEZWbjo3MjBjOTk5ZQ",
+      "id": "OExwckZnVlF6aGN3V0E1REFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa0Z4TVMxM1ZXOXhVRGRYVFdWaVFreGxaWFJPTWtKbU5tVkxXVFZIUmpCNmVWQXlTSGh6VURKUlVqTnZOVFJLYVcxamJtZE1ZbUV3VnpSTFJVVkNkRmxsTm5ObE0wNWtNV3BFUjFsV04wNXJWV3hzUzIxbVdVZE9UbmR1UjBsU2JHRnVZMjF6ZUU5MWJsTmZOR2RMUVMxbFdrNTZSSFJtY2xwcGF5MURjMnBNTUdwYVJWa1NGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkR1NtNWZjRkZaUlZKdVRuRkRUamxrTW1KYWIzWXhVbWhzU0hkbjo1NjBmNzVjOQ",
+      "title": "Data Scientist – Predictive Analytics for Marketing",
+      "company": "DataLab USA",
+      "location": "Germantown, Maryland",
+      "posted_at": null,
+      "url": "https://www.jobleads.com/us/job/data-scientist-predictive-analytics-for-marketing--germantown--e37f04732d4071dc96542fa9c0698833f",
+      "source": "JobLeads",
+      "role_category": "Data Scientist",
+      "remote": false,
+      "match_score": 4,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "Wk9rMDd0VkRlTGQ3cS1BbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbDkxUXpad1FWWTNTbFk0T1ZwdFNXMXZOM2hvYlU5c1NsOXVNSEZPV2xJelRGVnFRbWxOU0ZGVVkxTmlMVGRrWDNOMFMxaFhOVkE1Tkdaa09IUkxNRzVHZURkWk5IaEplSFZCTUVGaE9GTTJPV0ptVVRaQlRqQm5RMnh3YlhGcE9UUTFaRVEzU1RKR0xVVnVkRU5CWWpGbFprRmpjemw1TlRkTVJVOUVSekJUV0ZsNFlXTVNGMVJJTUZWaE4weGlURzl5YVRWT2IxQXpURlJ2YlZGTkdpSkJTRTR3UlRkSFVIa3ljRmRyV2pOSGRFVldaa1pXWkZKcVVIcEZjamwzUTNkQjo3MjBjOTk5ZQ",
       "title": "Senior AI Data Scientist/ Statistician",
       "company": "Merck & Co.",
       "location": "",
@@ -666,33 +796,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "bWRtd09VMkczRmVMdmNySkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmRXTlZBMVRFVXlZbTFPVUVSNGNFdEpielZQVG5kclQyUldiR3RFVjFRMlVVeEpaR2xKVVdST01raE5NazlFU0hsUlRuWXdNR2xwV2psTlEzUTVTMDlxTUdKV2IzZ3RaRlJ1ZEhZME5tTlNhbVpJVFMxek5uUlVURmRJYXpKQlQwUlVVRmhMWTFwQlpETnhRM05vTUVoQ00ybGpjRXcyUTFjNGNtWXlaR2R6TVRkNmNqa1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkRldUSlhiRkp2YlU5eVJYbFdUblUxVFU1cVRqZGphRWxCYUhWbjowZWU1YjhkNg",
-      "title": "PiLog Data Engineer",
-      "company": "Quadric IT",
-      "location": "Hopewell, Florida",
-      "posted_at": null,
-      "url": "https://www.linkedin.com/jobs/view/pilog-data-engineer-at-quadric-it-4497657153",
-      "source": "LinkedIn",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 4,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "bWRtd09VMkczRmVMdmNySkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbmxpY0ZGS2FrUk9NMGw2TFhwUldVRXlNWGxsYTFGMlNXRlpVWFZGTkVKaWFWOVlRWFF6YkdNNVRHcFRSVnBIYTBRMlJ6bHRUME0yVFRWbFdsOU9OMUZDUkhKSVdsWnliRll3ZWw5SGFrRkVMVGhMWkRsNGFGRjJVelY2V2tSSWNGSm5hVFJHTldSRmRsZEZiemRVUkRoVlIxRllXVVJ3UlRoMFJubzVUVUZYZVU1MGFqZ1NGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkSGNrNHlkbk4wUTBscllrVndTWEZpZVRGNWJsRTRWVlZ5TWxCQjowZWU1YjhkNg",
-      "title": "PiLog Data Engineer",
-      "company": "Quadric IT",
-      "location": "Hopewell, Florida",
-      "posted_at": null,
-      "url": "https://www.linkedin.com/jobs/view/pilog-data-engineer-at-quadric-it-4497657153",
-      "source": "LinkedIn",
-      "role_category": "Data Engineer",
-      "remote": false,
-      "match_score": 4,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "OXNKck40Y3l2WFlRR240eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWGxSVDJGTFJUQlpOblZoV0c1aFppMDVlRmh3U1VKallWVmZlRlJKTmtWbFN6SnpUR0o0Wm5oUlJrUlpkbTVDV21zdGNuaEpORmd6ZFZZdE1ISjNielY1U3pCWGNHcExSRUpZVFc5Q2NXRnNXbDlZV1c1d1Rtc3dhREYxUXpCelpGSkRhRGt4YUU5UlNsVnljRVJuZFRSeFRVVTVaR3AzZFZOVGRVdG9lVkZLWTBscGFEZ1NGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkRmFtVnhYMloxVGtGTVZEQlZPV1pDY1hSSFowbENRa0pMY0habjo0MDk3ZWZhMw",
+      "id": "OXNKck40Y3l2WFlRR240eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazFqUTFFME5rbDFjSEIwT1Y5V1F5MDJWMWx5V0U1U1UxYzFiVU5mVkdGS1lVZDVhWEp0UTA5c1pubHFTSGRZUW5NMVJEWnhSMmxNV2xsWlpuSm9Sa3hTWldsNFRVRk9NVTUzZFhCc1JuTkxlVTlGTjNkNlRHWTFPVkZEZERCeVJXazFXV3BuU0VnNGN6RnJWM0ZSTjNFM05tVm9TbGQxTlRSa2JsaDNhVlJ1VG5sZkxWQVNGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkSU1ETk9NM28yVW1wZmJrbzVlWE56YlhSMmQzcFJWVzFVYkRSUjo0MDk3ZWZhMw",
       "title": "Machine Learning Engineer  (World Models, Robot Learning, Reinforcement Learning)",
       "company": "Path Robotics",
       "location": "Columbus, Ohio",
@@ -705,20 +809,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "eUUyel9IY1FkcXF5ZGsweUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazF5T1dWclpIbHZkMFF0UVRkVVVXZHhWVE5zZUhaZmRYSk9NbWMzY2pkU2ExSmpSVzFmV0RFMlFXMW5TV1JTYzIxSGJtOXlXbVpKT1ZabWVWaENhR1JFVTBaRWNXSXlabHBZVG5WU1NWQlpUR2cwU1hBNGJEbFlNMVZQUTJ0dGNXUmpTVmxIUzI5SWEzWXpNR2s0VW1ocFduWmFXbk5HU1d0dmNDMDJkMDlpVUhwYWNqa1NGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkSWRVRmlSblUwWkVGMldURllWelZZT0hsc1NuazVaVXRXUVd4MzplZWYzMzNkNA",
-      "title": "Machine Learning Engineer at SynergisticIT Mount Pleasant, SC",
-      "company": "SynergisticIT",
-      "location": "Mt Pleasant, South Carolina",
-      "posted_at": null,
-      "url": "https://janis-siegel.com/job-library/job/machine-learning-engineer-at-synergisticit-mount-pleasant-sc-NiszWENlZ1V6SzhUU1QvbmROYnBiM1FNOWc9PQ==",
-      "source": "Janis Siegel",
-      "role_category": "ML Engineer",
-      "remote": false,
-      "match_score": 4,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "OXNKck40Y3l2WFlRR240eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEphVGt0RWNWZHdXWEZrV2poUVJWSkVkbU5TYlVWdGNYTllVREJuYlZsQmNHRXdXRWwzWmxWMFkwdGFaVkZyV0RoaVgxaFRlWGRHZW5wNllWSTNZVUY1UkhaMU0yWTVjeTB4Wm1GSVdqZHROMFZTTTJOM1QwTlZNRUpLTWt4clJWVktiVnBJTW5STVoxUk1YMDVPZDA5bVJWVnVPVlpSUkZsUU1XNXpXbEJaZDNFeU1Vb1NGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkRlRVeExZalE1TWpkT1pVaElNRVY1TVhSVE5HRkpOWGt4Y2tsQjo0MDk3ZWZhMw",
+      "id": "OXNKck40Y3l2WFlRR240eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEV0YURoelZFdHlXWFp6YlhGd1JXeEtVM3B5Vms1bE9IQnRhbEU1TlVGb2VWUlZaRVZtTW5obVNsOVdWVTFRZFhaemNYbEZjRmQzVm5SMmRGSlFia3d5UWpOemN6TnRWREppYjNaeU9UZG5kelpqYnpac2JqaGlUMVUwU0VWa2FrOU9TR3hPTjFWT1ZtVnBSWEpLVXpCcFVqWjNhV0ZmYUhSeGNYWnlSMnRTU200emRXb1NGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkRk0wdFNOR2xLU1RsdlNrTm5TblozVVRnMlpXdFFNazVDTUhsMzo0MDk3ZWZhMw",
       "title": "Machine Learning Engineer  (World Models, Robot Learning, Reinforcement Learning)",
       "company": "Path Robotics",
       "location": "Columbus, Ohio",
@@ -731,20 +822,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "eUUyel9IY1FkcXF5ZGsweUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXR4VTJ3eFVrNVFjMkY0V0MwNVZsOXNhMDFJYzNCdlUyMWtXSGxLTkd3eVoxVk9ka1Z0VDNWWk1XNW5MVzV3TWpWaFRHNDJYM05DU1ZobmVUbFBOWGR6YkUxQlYxTTRiVW8zVFV4d1dtWllTREpHWjJ3MVJHMVZUVEoyUjBKM1NUTkpSR1JCVG0xamJGaHpTMGRtWkhobVkwUlJWVTAzYUd4c00xQkdSSEE0ZERaWlZYUVNGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkR1luWjZhVTFzTFVFdFZIWlRkV0pWZDBKdmRGRkdiRzAyV0MxbjplZWYzMzNkNA",
-      "title": "Machine Learning Engineer at SynergisticIT Mount Pleasant, SC",
-      "company": "SynergisticIT",
-      "location": "Mt Pleasant, South Carolina",
-      "posted_at": null,
-      "url": "https://janis-siegel.com/job-library/job/machine-learning-engineer-at-synergisticit-mount-pleasant-sc-NiszWENlZ1V6SzhUU1QvbmROYnBiM1FNOWc9PQ==",
-      "source": "Janis Siegel",
-      "role_category": "ML Engineer",
-      "remote": false,
-      "match_score": 4,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "dFo4RWl4cHhrVGdINFIzZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXRRY0UxVWVWUmtkR3RpVlUwNVdWcEZRMFZwVTBvNGEwUkRRemQ1TlRFMk0wSndSRmhxUWtaZmVYTkNibVpoZDFOTFFuRmxRMVV6WmtwVmNVeGxVMmM1Y1VORFVWbE1VWGxzY2xOdWNFUlliMVJHVmtkTFNuQkNjbWxRY0VONGJUZDVZbFpEWld0cFUzSnNOazl1YjFnNVprZG9VM1JOZURGV1IzZzFkRW81YzBaMFVFZ1NGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkSVZHWkRORVl5TWpad2VFMUpTelZOTUVSMVkwOUZjbWcyYlRaUjozNTUxZTg5MQ",
+      "id": "dFo4RWl4cHhrVGdINFIzZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1oyTFRaNWJqaHlUMlIzUzJaSmR6QjVObE5ZWjBjd1dsaE9XRzFoWlZaa2IyMXJhVkYwZUhCSlVXbEZiRmRLUTFadlpHOURXVGRyTm1OUlNYaG1MWFphVWxsNWNtUlVSRUZGWjFFd2VVTkxPVVY1ZGpKcE5tNVVSR0k0YUROdU1FbENOa1oyUmxJNFVHTXpTM1UwYmsxU1IxcGxjMlpKUmpWc1oxQkNWWGxHYUZGWWFHVVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkR1ZtNVBVa1I0VERSbVdGVXRTRTk0ZVRFd2RtVklZaTFpYWpCMzozNTUxZTg5MQ",
       "title": "Data Analyst",
       "company": "Reli Group",
       "location": "Savage, Maryland",
@@ -757,7 +835,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "dFo4RWl4cHhrVGdINFIzZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbnB2YTFab2VGbE1lWE5xZWtOWE4yMXZVR1ZPTFdwRk5VSnBTWFF0U2xSUVFYRnJaMUpaYW1KT2FGOTFUa1J3YVRsMVJsUlpVa3B6WkhrM2JHRnhVVkI1Tmt3eFkzYzBUM05DTFRkWFRGUXhjemRxT1c5YVZtbHZOVmxpV0VkamVWOUtNa2wzWVhsWU5EaHNjRkZSYmtsWlpUTlJRa3AyUkhWMlZIcHZOVjlvWTNRelRrOFNGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkSFJtSnhkak5QTFVwMmRsWnNhaTFCUlhsR2FVOXdXRkJYTFhobjozNTUxZTg5MQ",
+      "id": "dFo4RWl4cHhrVGdINFIzZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEpFVEdsS1VsbHNjMDl1Y1ZsdVdubGpabEF6YW5aSU1IUlFhMVJ5UzFjemJFeDBOVEJWUmxGVWRqZzBWREZKVHpRdGJFcHFlRGh5Y0hsUk9UZGZaa1Y2VURkUE1IUkxWRUpoWDNsSVQzcE5NMk5UV2t4RldrNXRXRzl2Y0ROSFFXVlRhVU5CZUROdlprSm9iWE5TYWtWYVlUTXdaR0pCVm5CcVYxUldXVkZUTjAxV1lXb1NGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkRlJVbG9NRzVuUmpCSWVUUlBOVmhSUkROak4wTkxXRXc1YWt4UjozNTUxZTg5MQ",
       "title": "Data Analyst",
       "company": "Reli Group",
       "location": "Savage, Maryland",
@@ -770,7 +848,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "T3dhdFY2VUJEQlMtQmIyWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkp0WWs5TVUwTlhOakE1TFhWSmFWWkVWMk5OZUdkd2RUSjZhV1U1YTA1MVZGcEdOMWg2TjJoSlNrTnJiVGR0TTJOVWIxcDZYMDQ1YjA5b1dqTmtVMmhzVGt0d01EVlBNMnBpTVd4alRqTk5Tbkp4YmpWdGNIZGtaSEJEYVhoVlgxcGxYMnBvYmxSVWFFZFRRV0pIYUROaGFHaEhlWE40U3pscVkzVkNSVzlOVmtFM2VFWVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkR09HVkRSbGRmZEdaQmVrNUdVaTFCUVY5Q01XRjVUVUZIU1hwUjozZGYzODIxYQ",
+      "id": "T3dhdFY2VUJEQlMtQmIyWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbTlQT1V3eWQweDJWRWc1TTFRMGVXWlZZV1ZGUVhGUlpuWnFaR2cyV2xkV2RXeGhiMjFmU0RGdFQwSjRSakpSTkd0emIydFFTVFZIWlVjelVFMU9ZbE5FUkRFeFgwSXlMVEZ4YUZZNFgzZEdZa2R0UVdkM1ZIRXhlWFp1YTJ0aE4wRm1heTFFTTNCcVRUUnhPVWRXVEVnM1UyVjFRVFJ1TkRZeFMwSkZablJSVHpRNGVWQVNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkRmRuWmhPR3hLWVZsSk5FWmxUbXBGUjNWMk0xSjBiRGhuWWpkbjozZGYzODIxYQ",
       "title": "BI Analytics Engineer",
       "company": "Uline",
       "location": "Somers, Wisconsin",
@@ -783,7 +861,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "OER1a0l3eS15SGQyNWY4NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2s1T0d4dFFsOWxiMVJ1VFhKNGFscElZWFpMZEVGRVVHWTVNVUpQWTBkRU1WRnRRVmR5VEVFellrd3paMWx0WmpWSFVVNVlTSEJzU1ZCQ2RHNXdkekJ4V1ZjeVJFOTFkbFZVYzJwaVMwVTNOM016V21Nd09ERnljV1pVZVZKM1RtcFhXbEppWkVWM1JrODFORWt5YUhZeFdXbFhVUzFFU0ZoVldHZHNZVmt3WTJFNGNFUVNGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkSVRUWk1OMHhHZFVOeE1sSm5SV2xHWTJKbU1FSmtVV3N0UjBaMzo2Zjk3NGQzNQ",
+      "id": "OER1a0l3eS15SGQyNWY4NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXd4UnpoMVZIa3RPVmRDTVdRMVYxWk1jSE5hUkRWYWVXSnBORVJsVlVGbGVGZDVhMGRHZDJocFFsTmhWRmxQZFd4WE56QjVObTFsVUV0b00yaFhWRUU0ZDBGWloyTTVZMlEyVTJGRmQxVTNNMGRPUkcxcVRXVkhOMUpCUjJzNWJXNW1ZVWRDY0ZOS2NWOVVUR2hrYWpjd1dsSmpOM0JTTUZWV1JISkdXVGhtUmkxeWNEa1NGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkSVJEWklNa3Q2Wm5OdVRVVlJSM050YXpGTkxURkRPR2t4T0Y5bjo2Zjk3NGQzNQ",
       "title": "Applied Scientist III, Sequence Models",
       "company": "Amazon",
       "location": "New York, New York",
@@ -796,7 +874,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "aUZrYzQ4SmVFQk80eVhCUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTFZU1ZjNVpVdDJWbVpNVkhoNmVYWmpZVkZKV2w5MldsbHZlSEF6VUhGeVVITm1SVzFZZEV4VlRVSjBOMjlDUW5ST1dWWTNkRFZZTFZWRk1WWm1lVk5ETjNkNk5rdzVOSFJXTlhKWVJIQjBNbkZFUkZWNFZXUnJVRTh0TjJGeFNEZFNkVFZPUTNwWE9YaFBVVjlJZFVGR2RETkdWbEZKWDNoeWVVbE9hMjVCWmtNd1VqY1NGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkR2JqZGFOV1ZtZFU5TWJIbEVaSFJNVlVsclNrRjZTVU5mVTBwQjo5NjcyMmNiNw",
+      "id": "aUZrYzQ4SmVFQk80eVhCUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUZ6YmpKQ1ltWk1PVWc1ZDNkWlZFVkpSVFJsTlVodU9EQjBSR3hwWkdWbVlqbEVWR2c0T1haS1pVOWZWRUZYU0doaFgyRXhjMlpwVlVwUlJWVm5SWEZtU21veldVZGlSRFJPTWtzeVIyNVdkRmRxTWkxTFFYZ3hTM0F3TlUweFREaHFTVVZNWWxFeFNFSTBUMjFrTVZrME1tbExXamRxY2pCdFFXZEVNV3BmYjFvMlpYTVNGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkSGIzVktjWFpuU20xU1MxZFBVazl2TTJzMlZXVnFaV2QwT1dGUjo5NjcyMmNiNw",
       "title": "QE Engineer",
       "company": "MACHINE LEARNING TECHNOLOGIES LLC",
       "location": "Little Rock, Arkansas",
@@ -809,7 +887,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "aUZrYzQ4SmVFQk80eVhCUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazlvVjA1RlV6RndkVGRzY25KSFRHeFBUMUZaVkVaTWRub3RjVXRvY1hONlpVRTFWbGhvVWtKcVFuVm9aM1IxVVhOblVHWlBTREJWWHpWMU9FVlVXa1pzY1hOTlRGRmFkMUZtU0hSa2QwOVdXbFJsVGtkTmJrSjFNRTFUYkVWQ1UweFNTRVpuWm5GRlpHczBVa1ZoYTJOSU4ySnlORmQyZG1GWk56RjFabE5mVEROd04ySVNGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkR2NtSXlZVTk0YmxKNFZsVk9Wa1JoVjJKWlpHOUhaMWhMVHpSUjo5NjcyMmNiNw",
+      "id": "aUZrYzQ4SmVFQk80eVhCUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVjh3YUVaVWVuWnpiRzVvU3paelJXbFlVR0kzTnpoSlNreDFMV04wV0ZKWFExTlJRMjl6ZVVGUk1HSk1TRWwzTmxSemVqUkVlWEZwWHpCQlNGVlFielp5UTJkcVdDMUNNRkU0T0Vwb1FrSnZNRmt3U0U1TVdFTnRUbnB4T0RSTGFuZHVSRmxoUXpacGFsUjVSRzVUVVdWWlpFRlBaSFJMZDFaaGNsbzVVbFJWT0V4U1lYZ1NGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkRk5WcEdZVTVvZG14TGFraDFabWc0TFdsR1QwOU5VVFZTU2tsMzo5NjcyMmNiNw",
       "title": "QE Engineer",
       "company": "MACHINE LEARNING TECHNOLOGIES LLC",
       "location": "Little Rock, Arkansas",
@@ -822,20 +900,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "TXVUeGNPU0xjYWdNYmVCakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbE56TlhKSVZXeHlZMWxVT0MwdFoyUm1OVm95TFhkeGEwMHhkWFpaWW14TFYweFBNek5rT0Vsa1ZrTlhZWFZyWjNGWU9ITnNaVWRLZEZKaE5FNUhXbDl3UXpCamNFWnhTMDVvYjIwdGFreFdSRXcyVDJGTGJqa3RabFJNVEU5eFpHNHpTRUpyZDNWck5tMXFWMTlUWjJrMGVXbHBhWGcwVEhCUlpYUmFjVmRGZWtWSmNGVVNGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkSVlVUklWa1pDUmpVM2IyUldZM3AyVDFZd1puSm5lRVpRYm5Gbjo3NDQ5ZmM3NQ",
-      "title": "[Remote] Data Analyst $1400/ task (Remote, Contract)",
-      "company": "INRAXO",
-      "location": "",
-      "posted_at": null,
-      "url": "https://jobright.ai/jobs/info/6b0f5fc8adb1c9c7ace6ca5d",
-      "source": "Jobright",
-      "role_category": "Data Analyst",
-      "remote": false,
-      "match_score": 3,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "VHB5UkEwdkFyclQ4NU9PVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbEJ1TTNCRFZ6RTBVelp0YlhKQmFubGFPVzh4YkUwelFtbHZXV3hRZDJsUVVXUkNXbXd0ZGtvMlVGUk1TWEJ0U3pNMVdUUnJObFpUVTE5NVNGOVFWVEprV25CemExZE9SSE5IU1dab01sbDNPRUpxYmpneFlqQnFhVFZGTVdOWVJUTlVVM0JUWmpsUVpXUkZaRmhsVFZKVWNYbHFUbDltVGtrdFRtaE5VbHAyVkc1Q2J5MFNGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkRmEwaHNNa0paTFRkV1RXVnJPVUZyYzBaeWFVUXRSbUZCTFZSbjozOTc3OTAwZA",
+      "id": "VHB5UkEwdkFyclQ4NU9PVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWE5xZUhSSFpFeG9iMTh6VXkwMkxVZDRVSEp0WkZKMGNqRm5VMlExYVhOVUxXOUpZa2hFTVVGdFMzWk1hbVpDWW5odFgxOXJVR051V25ac01FdEZkMnd6YzFCR1RGVkNkVEp0VjI1MFJHNVhiRWhWYzB4WU56WkNNbkZXWjA0dGFrMU1TVEk0Tm5kSFdsOUxWRGRyUTJod1MzVllVRXMyU0dkUFdrRnJkRE5HWDBFNU1XVVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkSVlYSTNabkk1WlZOd0xWQkRURUpmVDA1bVNuUmtPR3RLYTJkQjozOTc3OTAwZA",
       "title": "Senior Data Reporting Analyst (NICE CXone)",
       "company": "Kaiser Permanente",
       "location": "Atlanta, Georgia",
@@ -848,20 +913,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "Sk1IdTY3TC1xNld0SEFWbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFpFUWsxT1ZFRmtjbnBhWlhWNUxVZFRNbEJMVUVwa2FFUkNaVkJ2U1dJM1Qza3hZbUpOWjJkM1dFaHJOR1ZYVFhRNFVWQTJabUZGWlVSdFZtODFRM0ZJWTJKcFVFMUpXVEpOTkhKYU0xZHFSelpzTkZSVlNFMWhTR05NYUVKUVprUk9UR2gyWVhaSU5VUlFNVU5aYXkxUVRHaFdORUpHV1cxcmEwSjRMV2xDVDA5VFJETVNGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkSExXWXpUa05NWkdSNVNtOUNlalF6UzJabVIweHhRVjgyTFVoMzoyYjllYTU5Nw",
-      "title": "Data Operations Analyst",
-      "company": "Civic Calling Corporation",
-      "location": "New York, New York",
-      "posted_at": null,
-      "url": "https://www.indeed.com/viewjob?jk=b1d9c744fa43901e",
-      "source": "Indeed",
-      "role_category": "Data Analyst",
-      "remote": false,
-      "match_score": 3,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "TXVUeGNPU0xjYWdNYmVCakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFZLWkZoTWVYUXdhVjg0ZFdKRlZGaENObk5IWnpkbE1HSlFPVVp1ZGpaa1dGVk5TMjV5WkY5S2FsQjJNMnc0WkVWSmVqTTNWRVJUYlhOSFoyNUljSGc0VlZBd01rOVlMV0ZSUlZaMlluQTRjakJIZERGSFMzbHlWV2xUZVVKd2MwdGpTV2hNT1ZGVE9UVnRSMnBaUTNjeU5sbFJaMEpNVW5SbFJXUnphSGRxVDE5eWVGa1NGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkR1VqTndXSFZLV2tWalJHbFFiWGd3TkVSMFVWWjFVakpVU25kQjo3NDQ5ZmM3NQ",
+      "id": "TXVUeGNPU0xjYWdNYmVCakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFZTWnpkT01HSnFhVVl5YTFveE1ESTVkbnB2Y21GMExWRllMVk51WTFGb1F6QllWRmd3U3pOWE5qbGtSV2xYWlc0eWNXVlVURlpTVDBWTFNWWk9VVFZ1ZUU1SmVXNWxhMmhPTFdSbVNEVlZVSFZKZVZOalMyWmhSMlJaTVhoNlZuTTJZMDh3Y2xoUGRtcERkV1JHUlVWNU5FTmZWMk01YUZaRGRYUlZXVlZKZVc1SFowWVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkRk0wNHpibnBKTUVaalNHSjBRVnBWUzJGcFUyOHRVVnBGWVhKQjo3NDQ5ZmM3NQ",
       "title": "[Remote] Data Analyst $1400/ task (Remote, Contract)",
       "company": "INRAXO",
       "location": "",
@@ -874,20 +926,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "VHB5UkEwdkFyclQ4NU9PVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZaTFxU0hCTVdWbGxTVEI0U21WMGIyRkdiRzQxZHpKbFNEZDFVMjVxUWxWZlZsSm5UalJ6YlZodFkzTkVNbE5IVXpsZmRGaHVWR2gxYURkU1RrOXpZbTlPVFdoUGFHUjNhVzFVVXpOSFZIRnFUSFpVVmtOWFprNDFTMTkxY25VNVNqUjFSRmREUTBwc05FVkhSRlpDVG1GeVNVaGhOMnA1U3pJNFZrcDBNbkZsWkZoUWFEY1NGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkSWFIUTJZaloxV0U1MVYwbFVaR0l5TlhGa1NGbEliVzlGZFdoQjozOTc3OTAwZA",
-      "title": "Senior Data Reporting Analyst (NICE CXone)",
-      "company": "Kaiser Permanente",
-      "location": "Atlanta, Georgia",
-      "posted_at": null,
-      "url": "https://www.kaiserpermanentejobs.org/job/pleasanton/senior-data-reporting-analyst-nice-cxone/641/104077370992",
-      "source": "Kaiser Permanente Careers",
-      "role_category": "Data Analyst",
-      "remote": false,
-      "match_score": 3,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "Sk1IdTY3TC1xNld0SEFWbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbW96Ylc5aU4wZFRWbE0wWTFFeU1sUkRlR1ZpVFhCUU9YbDJhVUZoVjE5MFdrcEhjblpwT1hnM1ZXUktZMGQ2UW5GR1psWlpaVXRoY0daNGRtbDVkRkYyWTFsSlh6QnFPSGN4VmxwS1dHbGtRakZZU0dWUE5qTXdiVmx1UVMxbU1GRkhXVkpaWm5SS1JHVlRkbk5xYzFkeVZTMVhjM2w0Y1hWYVQxRXdUVEoxYUVKVmVUY1NGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkR1ZGcDJYMmMwYTBSSE1tdENkMnM1Y0RrMVFVZDJaV3AyV0RkbjoyYjllYTU5Nw",
+      "id": "Sk1IdTY3TC1xNld0SEFWbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazFTTkZNMlgyNUxiSE54T1ZkWFVtMHpiVFkxYm05VFFUWmtNekF6UldwaE9GbFhSSGx2Y2xoTVNUSnVlRzltY2pCMFpsZFFWemhUY0VkWU5WRmZYMDEyVm0wMmNHOVRUR1ZpUzJsRWFrUmZaMHh0Wmt4cE9IYzJabWxHZW14amVuWnpVbUp5V0hObFJEUjJkVmRrYkZwaFVWQm1hRFZNYTBodFdUVlphMGh5T1ZaS1gwZ1NGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkR01WbFJSVkZ4ZW1sb1kwSnRMVEJYVG0xVWVuTk5lVm95WkhObjoyYjllYTU5Nw",
       "title": "Data Operations Analyst",
       "company": "Civic Calling Corporation",
       "location": "New York, New York",
@@ -900,7 +939,46 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "bXlkRlBiVjFOV0h0SXRxTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXN5VDJkcU5XbzBiRmxYTmxjdE5ERnpSMjVyUzJOMGIwSlRlVzVMWkdWS1JtMXJUbGhIUlhsS1QwdENORzVwTUdOcmEzY3lTRlpXWkRScmFVZE5jbXAxTjFaMU1UQmlUVjlLY0ZkbWN6UnNUR0YxVUdkdmF5MUJTMGxtVUVFMlZ6RXlZMm93V1VaUVVFZzBRakJDV1RsVVYxcGFPVTR5WldabGRFTllPR3d5UTBwVGJUUVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkSVJWOTZibGhWTm1WMWFXNWFTVVI0UjBWWmNFazBUbFUzV0VGMzpjYzk0Y2M1MQ",
+      "id": "VHB5UkEwdkFyclQ4NU9PVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamRTZGtock1FVnNURGw2YURCWVNuUlBObUp2UlRsMFVXTk1WMEpwV0dSZk5UUnVOMmt4Wm5seVlscG1ZbE42YWtJeVFtbFVRMGR1YUVOMU1sTkxWRlJYUkRRNFJrSnBhMk5oYTJjeFVISnlkVVZwWlRGeVZFaGZjemN3VUdoeGMxOWZMV2Q1UWw5dk1tOVllRTVvVkROcGJGQmFhWGx5TFdod2RWbGFhMmMyVlc5TmVFNFNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkR1R6RnRXa0pTTUVWZk5sOTJPRXgwYUdJNGVFTmFhWFY2UzFKUjozOTc3OTAwZA",
+      "title": "Senior Data Reporting Analyst (NICE CXone)",
+      "company": "Kaiser Permanente",
+      "location": "Atlanta, Georgia",
+      "posted_at": null,
+      "url": "https://www.kaiserpermanentejobs.org/job/pleasanton/senior-data-reporting-analyst-nice-cxone/641/104077370992",
+      "source": "Kaiser Permanente Careers",
+      "role_category": "Data Analyst",
+      "remote": false,
+      "match_score": 3,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "TXVUeGNPU0xjYWdNYmVCakFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzlUYldwcmFsbDVia2xLZDBKa1RVNDVPRUpDYzBOS2FWVlJhV05EZUhkRE1ETkVkM1ZGVW5GalJrcHFVRE5yWW5WNWVXNXJhazF4V2t4blVuSm9hSFp3VHpSaVdtMVZjRXBqWkZCSmRFODFiRmRCYnpjdGNURklNbHBvUkhCSVNsUTBMWGxJVW5VelJIUkdlblUyUnpKa1dWRkRjV1ZZZVdoYVUzcGtkamgyZEhSTVZtTVNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkSVEwSjJiMWs1VGtoRlkxVmZXV3RLYjA0Mk1WOW1WMWRKZEd4Mzo3NDQ5ZmM3NQ",
+      "title": "[Remote] Data Analyst $1400/ task (Remote, Contract)",
+      "company": "INRAXO",
+      "location": "",
+      "posted_at": null,
+      "url": "https://jobright.ai/jobs/info/6b0f5fc8adb1c9c7ace6ca5d",
+      "source": "Jobright",
+      "role_category": "Data Analyst",
+      "remote": false,
+      "match_score": 3,
+      "sponsorship": "friendly"
+    },
+    {
+      "id": "Sk1IdTY3TC1xNld0SEFWbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVWROVlZadk1IWkVjVUZKT1dOb1JtazNaWGR5WlhkVk56azFSek4wYkY5MVMybFBYM3A1U1UxaFJGbEhkRFpsYm1sRlFTMURRV1JFWkVSYWMwdE9PVzB6WlhORWMyTnNORjlET1RkWll6TjFkRmh3V1RSSVVUUk9la1psV2xWWVRraHRSbXRFTmt0UllYaFhNVVZ1U1U1RE5sUTVTSFJ4TFVSNVJ6aGhlbWxXVm0xdlJuWVNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkSWEyeHZkbTk1ZFRSclpsWm1NVEpQUm5aVlZEWkZjSEZPTURCQjoyYjllYTU5Nw",
+      "title": "Data Operations Analyst",
+      "company": "Civic Calling Corporation",
+      "location": "New York, New York",
+      "posted_at": null,
+      "url": "https://www.indeed.com/viewjob?jk=b1d9c744fa43901e",
+      "source": "Indeed",
+      "role_category": "Data Analyst",
+      "remote": false,
+      "match_score": 3,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "bXlkRlBiVjFOV0h0SXRxTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbE50YmtWdGVsODVSMll5UzB0MFIwZGpNbEJZWnkwM2VqQjFUMEZxV25KalJuVlJSMWRWU0ZKVVV6Rk9MVkZGY1ZSaFptSjBUa05zUzJkeU4yaHRkMFJCTTNSeVNrSnZSMmhqZW1OUlEwVnpiVVkyV1VjMVZrdDFhM1JyU3pOeU1taEhMUzE2UmxRMFJYUnNjMlp4WkRBMmNpMUtWRkl0T0dkbE1WSkdOako1VVhwNVltRVNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkRlozUkROVkZNTTJoSFRYTnVkV052VEdJMGRXOXhjbGxHVnpabjpjYzk0Y2M1MQ",
       "title": "Analytics Engineer",
       "company": "Resourcesoft, Inc.",
       "location": "Downey, California",
@@ -913,20 +991,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "dm1VMFgxcnZPMDhVdU1YX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXRQUVZwR1owSktaemMzZFZRNWVUTmZUVGxJY1VjdFdVdFdNa05OVTNWblVuVTFXalZ0T0VzemJtZ3hhRGxwVTI5RlFtaHpSVWhDWmtGdk4yWlRhRVYyVlVOV2RVMXRVblZOYVRGMFNUUmtWMGREUTFZMVVVNHdjVkJIUmt4cE0yRkJORmwxWHpaVVl6WjZRME13VTJGdFJWQkxiREU0WWtSeFl6Y3RVR1pZVFROTFR6SVNGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkSGFGZHhTMnhSV0ZOU1IxazFXVzR4U0hwaWNXaDFWWE4xYVVGUjo3NWE3ZWMxNg",
-      "title": "Applied Scientist US remote · Full-time →",
-      "company": "PracHub",
-      "location": "",
-      "posted_at": null,
-      "url": "https://www.jobleads.com/us/job/applied-scientist-us-remote-full-time--united-states--e440f904d3841496793e7bc54903c4e85",
-      "source": "JobLeads",
-      "role_category": "ML Engineer",
-      "remote": false,
-      "match_score": 3,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "R295ZnMzaXpMMnF1ZFpNQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXBhY2sxUFYwOVlUbTlGVFdONlVVazFRbEY1V1VKT1kxTmhMVGhEUzBsRlFVbDZOVFZ6TmxOWVVWZzVSVWxFYTBwT2FqaHpjRkZzYWtKb2NXZzFWVmx6TFZsTGJHOUZYM2ROTnpKWVFYZGpaRGRmWjI5ek0zWldiRFJUUVVkSU5WRjJNRzFMZG1KbFZrMUNTRGRRY205SldrbEVUSE5QYjFCSVpUaGhObFJETmsxc1puRVNGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkSGNqaG5jMnRoWWxrNE5XSXlOMnhwZWpJdFJVTmpNMGxHUzJWQjpmYWJiZTFmYg",
+      "id": "R295ZnMzaXpMMnF1ZFpNQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVE5TWTNKRWNuUkJiME5oTTNsSVNGRnVlbkpaVkRobU1pMHhVMUZqWWpSbldGaHRiV05ZTkVsUE5XaHhkM0o0V1d4S1ZHNVVRbTVmTmpCc1ozZ3hRWFJxVjNobFp6a3pXa1E0ZFZoR2FtZGxiSEJXT1VGWlgyNVhaRkZXUVhCdmEwRk5VM0l5T0hBMVVIZGxiblZxVkZkeWMzRlZjMUYzZURSV1RHeHpTSGwzYlROTGNsa1NGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkSFFsVkRZbVpRVFc5RFQwSndabGhFZUhkUU1ERlpUVUk0T0daQjpmYWJiZTFmYg",
       "title": "Applied Scientist III - ML/NLP Research & Deployment",
       "company": "Amazon Inc.",
       "location": "East Palo Alto, California",
@@ -939,7 +1004,20 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "Q001Qk1Vcmt3a1BsVkplbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUZtUzBkV1RHNTFiSEpOYWxGcWFITnpRelV0WlZaeVZFTk9kbDlNV25WZlpXTk5UVFJ0VURCRFp6bEphV1pHZWpWcFh5MDRVbGw2UTAxTGF6aFlRalZ6ZWxnM2EyRkNlSFo2WldGQ1dYaHdhRk5KWjJvMFZYWllOVUU0YVVSVVVFaEhTMFp5VlU5bmR6TjBkR1pIZEZsSUxXOHphRFpUYW10bVZXZGhUazFaUWpCWFp6UVNGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkRmVFdGhVazFFV2xCdlRHMXNRVEZtVWxaR2J6aEJObTFLU0dkbjoxNGIyMjY1OA",
+      "id": "dm1VMFgxcnZPMDhVdU1YX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkV0YkdsQlNGUlVWbXR0YzFJeWEzcE9RV3BpWmxFNGQzSnFRbTlNVFdJeldXRk9OVFZ6Tm5CaVRtaHBUMDFOTUVWaWVXcExZVmRxV1ZOcGNGb3lSVGRTYVcxbk4xZFBWa1pIZGtkV2EyZzVUbFpyYmpkeVNuVTJRVXhGUTNkQ1psaEJkSEZ5V1hsb2QxSkJNa2MwUTFwRGJ6TkhiazVqYUV0SFZGOWFPVVZUVG5WNVFXa1NGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkRmVIRnBiRkpDTW1sR2FYVkVhaTFWT1d0WGNWbHlOMWxNUlZsUjo3NWE3ZWMxNg",
+      "title": "Applied Scientist US remote · Full-time →",
+      "company": "PracHub",
+      "location": "",
+      "posted_at": null,
+      "url": "https://www.jobleads.com/us/job/applied-scientist-us-remote-full-time--united-states--e440f904d3841496793e7bc54903c4e85",
+      "source": "JobLeads",
+      "role_category": "ML Engineer",
+      "remote": false,
+      "match_score": 3,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "Q001Qk1Vcmt3a1BsVkplbkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbHBrUkV0R1RrNVRhM1p0ZGxWTE5sZGxPVFpOVlVSMGJVbHBRMVl6U0Vrd1dFVm1PRVZOVm1WamExRm9jRVJmVGtZMFFYcGxaV1JNUjBaU1JVOHliVFJRYldKdVZrZG1Xa3RxTkV0aFR6QkxZbDlETkV4dVZWYzVjVGhNVG01Sk0xbFJTbTVKVERZd1JqWkJOVk00UzNveVR6Y3dPVU5oZUhGT1UwdHpXV1pQVkc1a2EzY1NGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkRlkwaHlaeTFDUnpWbFRUbG1aRU55UVZveWNHeE1ibkJmZEhoUjoxNGIyMjY1OA",
       "title": "Computational & Applied AI - Scientist",
       "company": "Genentech",
       "location": "South San Francisco, California",
@@ -952,7 +1030,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "TVdqS1lLaFJ2VHZId0F6NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1J6VkU4eE9VZHdWVEo0T1dGRU1HRkNTVXRzYlZWRFlXMXRPVzl5ZG5wa2J6VTJWVTFsZDBsYVVFVlhWbTgxU21KWVkzaEpNRlZDVGxsdFYxbEtjM0ZhWVdKS2JGazFia3BNUmxORWFHVlRPVzVSWkRGdloxRnRXVlpETW1ZMVkyMU5RVmRmVFY5cWVXVnJVMmQyU0ZkelJIUTVPRXRvTVhsVFYwOUpUR1ZHYVdkRlgyUVNGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkSGJHVlpiMkl3WDJ4cGFuaElTamxHTjJoa2JuVk9TRTR0VVVkMzo1OTRmZTMwYg",
+      "id": "TVdqS1lLaFJ2VHZId0F6NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbnBxTjI5UVkxOVZNRVZuYms1T1kwRkJOMUZMVFZGWE9HNVdkV1JYU1V4RmFYWnNVUzFqU25wUmQwUnZia2RoYzAxc00xTkVZV2d5Y1d0aFdEZGFTMGRMT1ZkcU1GZFhNMU5YU0dJNFQzQXhURVZzVEhRMVlrUmxSSEpxV0ZWMlFrUnNUbE42Tm5VdE5UQnVhbTVvYVZrM1lWWjRTVGh0TTFOaWVXNTBaVEpEYUZwbE5Fc1NGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkR2QxcHZZa0ppVlhCQk1FMVJNVmd4U0VWbVQySXlWV3cxWWxGQjo1OTRmZTMwYg",
       "title": "Applied Scientist III - AMZ10495951",
       "company": "Amazon Inc.",
       "location": "East Palo Alto, California",
@@ -965,20 +1043,7 @@
       "sponsorship": "friendly"
     },
     {
-      "id": "eUFMaDdzNkJvMkN2Nm5jb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblEzT1dOblltUldSMUpIWVc5WGMwMVlRakp4YW14U2JXUnNTbmhVYURORlIxbHRRVkZDZDI1R1JESlFVV0prUWpORlpuQnZUV0pwTm1aMlJWb3pXRXB6ZWxaclZrMVdVM0p1VmxoVldsUmphV04yYUdZemRreFpTME5WWTJSWmNubzNOMlZ3Um1FMVpESTFhR0UyWm5KblFrWjFaRzR0ZWpCRk5tVklSRTFzYldodmMwWVNGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkRlYyaFFSa2hVVDNCcGVXbGlWRVpmZEdsYWVUQjFOelp1WDJOUjo0MzcyNzQ3Nw",
-      "title": "Data Analyst Apprentice: Build Insights & Apps",
-      "company": "Military, Veterans and Diverse Job Seekers",
-      "location": "Camp Springs, Maryland",
-      "posted_at": null,
-      "url": "https://www.jobleads.com/us/job/data-analyst-apprentice-build-insights-apps--camp-springs--ecdc66fe3b3e5261d3957e257f86ca416",
-      "source": "JobLeads",
-      "role_category": "Data Analyst",
-      "remote": false,
-      "match_score": 2,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "VmQ1aDZCY1V3ZElHWWxpb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1JpT0RFemJWQnhiVVZJYldKTmFsZEZXRkpmWm1sTk5HSmlWbmxwWmxWU2NuSTBiMkk0Y1U5S1RXVlJZekpDVjA1MFZVbzFlVmxpYjBodmFFTmthbVJoZFRacFltWjNOazl1UTA1bmNqTmpYMDlsUkU1Vk1rSmphMFZPV0VGM1NsaHRaVk5pYkdKcWF6aDRaVVI2WkRNMU4wUm9kekJzWHpsNVMxRldWbTR3VjJzMUxVd1NGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkR01XVktObmRwYkdwdmNtODFkVVpZVld4WlpETkZkMVJzYTNoMzowMjhiNjUxMA",
+      "id": "VmQ1aDZCY1V3ZElHWWxpb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWg1WmxJMFpWaGZkMEl3VjFkRFpGZFZkRW90VTFaWE1uUkNkMG94VDJsQmRVUmxVbnBpWlRSeFJuTXlRVTB3VVcxME5qbFNWRE16UTBwVWRrc3pja1UyYUZRMmEzUmtjMlpWZVVaYVlVRkdUbTg0YjBSWmNXVTVURUpDWkRWUWFqazBlRGxYU2w4dE1XUmFWM3B5YzJoMVJHWm1OM1J6UkVSd01tSnZTbTlvWkhwMlRFOFNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkSVFVRXhXRlpET0ZabFEzZHhXVTFGVTNwaE9VVm5kSFk0YlhKMzowMjhiNjUxMA",
       "title": "Environmental Data Analyst at International Paper United States",
       "company": "International Paper",
       "location": "Harrogate, Tennessee",
@@ -991,7 +1056,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "eUFMaDdzNkJvMkN2Nm5jb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVUpMU0RWbGJVdExaRTVNUXpKTmFUZFpOMDgwWTNKalFVUXlhVXQ1UlRBMFQzbHBZMDlWVWtFMFJVMHhaVVIxUjJObFEwY3phMVY1WTBOR05qQjFUMDV5Um1WR1luSTBkRUp1Y0cwMWRrdE5PRkpXUm5KMmJUQlFXRlpQZVV4M1RIZ3llVGxMWmtWSk5EaHBNMGxWWVhoRmRqZElTVFpFYURWWk9YbDFWRzVzZEZKMVF6Y1NGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkR2N6Tk5aM001YWpJdFJ6UjFaV2R5VVZWTmRYRkVkRzR4V2tSQjo0MzcyNzQ3Nw",
+      "id": "eUFMaDdzNkJvMkN2Nm5jb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVjlhZVhwblFraHpRVjlUWkdoT1ZUa3RhWG81WTFvM1dqaENUblYwZVMwNGNEWm1XVmhUTWxVNWNWQkRhemxHUTFGMlpIRk1NRkYwWnpkalZrbEVVM0YyZUVWcVlURlRZbHAzYjFVMk1VOW5UbEl6YjJScVdEZHBZVE5ZUTNFeFNIbDVVSEpJYVRaMVZFbHZTRzVLYmsxb1NVbDNlR2QwVldWUVVGQnRjbTFSVEhnMVgwVVNGMXBZTUZWaFgxOUpSM1J5UTJwMVRWQnRkRzF4TmxGVkdpSkJTRTR3UlRkR1pWTk9VR2N3VW1ZdGNESklUVUZ3UVZWRGJYTTVlRlpTWTNKMzo0MzcyNzQ3Nw",
       "title": "Data Analyst Apprentice: Build Insights & Apps",
       "company": "Military, Veterans and Diverse Job Seekers",
       "location": "Camp Springs, Maryland",
@@ -1004,7 +1069,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "VmQ1aDZCY1V3ZElHWWxpb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa1ZuWlY5d2NUSmtVMUJVVmpsRFZXa3pTa2g1UmxsT1VHcFFhRlk0TFc4NE1HVnJhWE40Y1hwS1ozRnBWMU5CWkZkRlltRklRbkYwYWxOTlJWWk5hbFZHVTFKcVRqSjNXRWhMZW1jNU0zWjZaMGN5TVVvdE5XaHFXVE5YTW1aRlZUSjZkMDVaTlhreVJITkhTVjlyTUVwTldubzJja2R3VDBKaFFXVjVSRm94V1hWWU5IUVNGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkRmRreGFPRFV0YW5ZeFJYZERMVVF4WTJnMFZHZHljR05NTkVaMzowMjhiNjUxMA",
+      "id": "VmQ1aDZCY1V3ZElHWWxpb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFZFYkROSk1EQkxXVkI1YUdOdlkya3pWelExUkZoRVYxVktOVTkyUlU1Uk9VeGhTVmwzZG1ZNFZEQnhUR2xqT0ZCRWJYSjNTVUV5WkRoblZHeFpVRUp6T0hGTE9XNTNXSEZuUmsxNFpXd3dhRXBpZWxsUlFURkRUM1JLWkhGd1JFSjZSV0phTldFMlYxUjRWbEJ5YUZaU1RsOVZjMjl6ZDNoVk4yaDVOemhqZUhSUk1WWVNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkR1FUTXlXSGRtVGtFelJtMHpWamhDU1hGNVpYQm1ZMDVsWW5KUjowMjhiNjUxMA",
       "title": "Environmental Data Analyst at International Paper United States",
       "company": "International Paper",
       "location": "Harrogate, Tennessee",
@@ -1017,7 +1082,20 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "NmJqeXRFdFVTRVJJUGgycUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamw1TFROdVduZHZMVk5qT1ZGSk1XZEVRMGxVTVVWZllrZE5iRk4xWlRCMGVsRXlOVkF3ZWpaSlgxVnplRmgwVkhjeVRrdGpWbEIwVEVkaU1GQmhTMWd6VW5sU2VFUlZjVjlOWlhCdVdtTjRiM2xXYzNsUU1WVkdTRkJYTm1odWJtTlBkbWxWVjNaZlJuaENhSFY1VVVOd2JXaElVMTltUW5SNWVHSnpTWFZaUlUxVlQyd1NGMGw1T0ZSaExXb3hTSEoyUm10UVNWQXpXVWhmZVVGVkdpSkJTRTR3UlRkSE1sZDZjR2RRUkRabVRscHlaVFZGUm1OUlJIRnphbGx5V2xsbjpmMzk4YWViYw",
+      "id": "eUFMaDdzNkJvMkN2Nm5jb0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTl2Vm1zMFJITmtlSEZMVlZKalRtUmpPWEJ3ZFc5aVpIbEVNM0Z6WDFoMVJUTjNWME5KY0dWc1dVVlZNVE5EVkZWS1dVRjFNemwyUkhkT1dGWTRWMnBpYzB3NFkwOVRNVWswYm1zNExUaEtaRmhZTURBMFUzSjZRMVEzUW5kT01HSlZYMk4xTmtwSmJ6QXRPVU51V1dwVExWOXZTbkZqU0dsemFHaHJkREpmUTBoaWNGQVNGMkZJTUZWaE5EWnBRVGR1TUdwMVRWQnlOa2g0ZDBGSkdpSkJTRTR3UlRkR1ZWQXRZMFprYlZwdU5FWXllblZwZEZkd2IxUndhM2d5WXpCQjo0MzcyNzQ3Nw",
+      "title": "Data Analyst Apprentice: Build Insights & Apps",
+      "company": "Military, Veterans and Diverse Job Seekers",
+      "location": "Camp Springs, Maryland",
+      "posted_at": null,
+      "url": "https://www.jobleads.com/us/job/data-analyst-apprentice-build-insights-apps--camp-springs--ecdc66fe3b3e5261d3957e257f86ca416",
+      "source": "JobLeads",
+      "role_category": "Data Analyst",
+      "remote": false,
+      "match_score": 2,
+      "sponsorship": "unknown"
+    },
+    {
+      "id": "NmJqeXRFdFVTRVJJUGgycUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0Z0WjIxUFRWcHBMVFJDWWxrdGRYbzBOVXQwVldKVU5ucFVRbWxYWldkWFFtWnVRVTVsYld0a1JWUnFSWGhxYzFsWE1tMUhkVFJGY1RKTVgwOXVlVlowT1MxaFFtVm9RV3R6VUZOMlFYaEhiVnB0U1U5RFlYZHpaR1pFTkVSWWNGQXlObWMxTXpGSlRXTTBSbXhIT1hkTWJubENZbFZoU0ZkclVtRldkRk5PVVd0b1ZVUVNGMkp1TUZWaFgweHlRbkkyVHpRdFJWQjNVR2xpWjFGekdpSkJTRTR3UlRkRmNqZFlORlpxYjJsWlgxWm5WbDl3VWpGdU9XNVZPWE5WVVc1QjpmMzk4YWViYw",
       "title": "Applied Scientist III",
       "company": "Expedia Group",
       "location": "Seattle, Washington",
@@ -1030,7 +1108,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "RnFGU2I4SXZvblV5eGpWaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVnBGV1hwNFFXOXBjREZ5Ym5KR1lscFNTbVUzUVU1YVZVVXhUWFpIWVdrd1dGWkdObEF3YVZaUVYwZHpWRVU0YzBkMFdtaHJaa1ZyYm5saGJta3RVbkpYYURkeWNWTlVhMkpOYjB4V1dsSkRPRVIzTjIxRFZWcE5kazUzV0ZKdVJVNVpRVE5XU1RaNU4xRm1jR1UwYzI1eFJtSTFaVWszTjBSQ2NtTlVkV1YwTVZSWlVEWVNGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkSGVIVnNYMUZmVWtwRFJrOWtUMHBoVGt0bmJtWmpSamMxTVhWUjowZTMyNTgzMA",
+      "id": "RnFGU2I4SXZvblV5eGpWaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE0wYmxSRVZXWm5XV05FWlUxUlgxTllSa3hhYUZZMFgxVjBObGg1U0hJNGFucHRYMVZXVERkaFVsOXRTRkJ3TjB4ek1sTmFTakJ3YTNsb1kwVlFZVlpPYUZsQ05qQlZORGQ2TURVelIwOUJaWGRLYUhkWmFFaG1kbWhpYzBWdlUyZDVOWEJtUVdwSmJtTlVVMlozV0ZvNWJrSmZVbkpLTjNCNVNUQTJSVkJ4V0ROV1VsOFNGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkRk5qZHBibFJXU3pCemNGUTNVbEYwZURoWE1VODVXa3BmVVZOMzowZTMyNTgzMA",
       "title": "Senior Machine Learning Engineer: Scalable AI & Tech Leadership",
       "company": "Facebook",
       "location": "Concord, North Carolina",
@@ -1043,7 +1121,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "RnFGU2I4SXZvblV5eGpWaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakZ5TWtoeGQydFhVMlI1VFV0VWMwcHJSbEUwVmtGRFVGVnNUbEpSUlZCclRHdG9VSGx1Vm5kR1ptMVlOMk0zTW1WaldVUnFTMkYxU0ZCNFFtUnFjR0p2T0ZWWk5UaHNUV3hZZGxveFUzSnFjbEEyYmpCTlFtNU1la0pXYkV4R2VIaFJabTlTVW1sS09GZGhYMnBYWTA1a1IwTnNNVUZoVmtKWVkySnRha1ZKYlRoeE9UQVNGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkR1UwSlhURUZ1WVhSNGVpMW1iV3MzVFhoamNsQkhSVkpDY0dKUjowZTMyNTgzMA",
+      "id": "RnFGU2I4SXZvblV5eGpWaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVEY0V25velJ6aEdiM05NYldKSVZrUndaMUZZWjBGcVYzUnZaR0ZtY0VOQlowTldkVmN0YzNZeVkzUm9YMVJxZEdOelkyZHBkamhxZFZaVlpEQTVWSEUzUlhKR2FEaEhMV2R3TTBrM1dFdzBjbkpwZG5wdk5GQm1Sa2RPV1RrMlQzVmhhRkpNVlVKNVpHczFNRFpQYTB0WlRGcFZaVGRUZEc5b1ZFdHFPVU5RVUZsVmRHRVNGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkSVlqUkZZelZoVVVGeGFWTktZV2wyU1RoVGFrd3paMFJtWlVWQjowZTMyNTgzMA",
       "title": "Senior Machine Learning Engineer: Scalable AI & Tech Leadership",
       "company": "Facebook",
       "location": "Concord, North Carolina",
@@ -1056,33 +1134,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "SDY1RE90aU5RQ1Bra2V2bUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzA0VEVWVFJGbHVjSEIyWkVJeU4zUjRaMTlwVjI4MFpERkhkMjVDZUdsbE9YTkNOVFpvYm01b2VFSllTRFpFTmtWeVoxWk9ja2h1UkhoSUxXNUVUekpJZUd0TGRsRnhZMkZtZVhkMU9EWk5aVGxpVjIxcVVUSXRSSFY1UlU1ekxYTkVNM1YwYjAwd2NtMUVkM042VldSclh6SmhSR0ZRVkhoTVMwTkVTMWRVTURSMWRDMFNGMGRUT0ZSaE9YWndSblZFV1RWT2IxQnJPVEpKTkVGbkdpSkJTRTR3UlRkSGNuaGhjVUUyYjBaSWJFZENja1pWY1UwM2JGVlpiV1JRUmtaMzowNTRkMWM1Yw",
-      "title": "Data & Methods Analyst",
-      "company": "U.S. Department of Defense (DOD)",
-      "location": "Bethesda, Maryland",
-      "posted_at": null,
-      "url": "https://www.ziprecruiter.com/c/united-states-department-of-defense/Job/Data-&-Methods-Analyst/-in-Bethesda,MD?jid=67c34b8fa10ecb76",
-      "source": "ZipRecruiter",
-      "role_category": "Data Analyst",
-      "remote": false,
-      "match_score": 1,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "SDY1RE90aU5RQ1Bra2V2bUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGhRVDBOTGEyb3dhWEIyYTBwR1VEWlhXWE5MY1MxRlJXdGxVVTl2U0hrM04zSnZUWFpLWm5WWVJESTNaRlpoWXpadlgxb3hRa05tVTB4MlMydzFjMVZpY25Wa2VFUjBZbE54ZEdwTlNUZDVZbUZCZDA0M1JVaE5TRTVMVVhsYWFsTnplV1JhZDFBM1J6ZHBMV0psYUhkRlp5MUVlVVpLYjFCMFlXNTNiMVpJU21wNk1tZ1NGMGRwT0ZSaE56ZEdTRFJxYlRWT2IxQXljR0pTTFVGUkdpSkJTRTR3UlRkR1IyNDFhVlJPTVROeWJERXliMVZJUVV4MldrcDZORFl6VXpWUjowNTRkMWM1Yw",
-      "title": "Data & Methods Analyst",
-      "company": "U.S. Department of Defense (DOD)",
-      "location": "Bethesda, Maryland",
-      "posted_at": null,
-      "url": "https://www.ziprecruiter.com/c/united-states-department-of-defense/Job/Data-&-Methods-Analyst/-in-Bethesda,MD?jid=67c34b8fa10ecb76",
-      "source": "ZipRecruiter",
-      "role_category": "Data Analyst",
-      "remote": false,
-      "match_score": 1,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "Rm5qVWpWZ3lNUHNPRVNPTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXAyWDFGWlVGUjNZakpqZUZkYVFraDNVbmxoTVhCblgyOVBUSEZKTVhKdVVHaDVhbUZ6U0dONVNqSkNNMlpNYjFoTFZGcE9TbGhsTTFOb2IwVnFYM1Y1UWpWUWRFNXBRVFZtYWpkT1pXTnZNMkprVEVkdVJFaHZPSGcwWkdOSk1sVmtUVGhOVTI5WWFYUjVkblZhUlZaM2QxSTBRekpLZFVZM1EyaHRkMUIyZVRCM1dEVVNGMGQ1T0ZSaE5qSjNTa3QyV0RWT2IxQnNZbUY2TWtGUkdpSkJTRTR3UlRkSVdEaFJXRXRCYlVndFRrUnVYMTh0WW1GcU16QkRWR1YyZGtoUjpiYjhjMmQ1ZA",
+      "id": "Rm5qVWpWZ3lNUHNPRVNPTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlk1Tm1jd016WTNhRkl6ZERkaWRDMXlTazEyZEdrd05UZFNjalJ0WkhKRk0wTTFXVE5NVldJNWRXeHRObFp1UVRWVWIyVm5SMFZKWHpVd1UxZG9Xa05YVlZreFZXb3hiSHBNWWpWdFpsQnVabGxoVG1kNWMySTFiR0V6VGtRNVFXeGZURVpXVDNRemRtVmhNV0UyYm14UVMxcFJRVTlpVVU5dldYcHJXSE5wZUU1eWMzWVNGMkZ1TUZWaExWTm1SVXBoWmpRdFJWQnpkRjlIYlZGM0dpSkJTRTR3UlRkR1EyUlBVR3hKY0dvdGRWUk1hbEZRWlV0aWQwUlhlRkozWDNCbjpiYjhjMmQ1ZA",
       "title": "Engineer III - Analytics (75217)",
       "company": "Rosendin",
       "location": "Dallas, Texas",
@@ -1095,7 +1147,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "MjdZdUY1ZVZJQTBvdENXWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmxDWlVoQ1JteGxlR0V0TWxFM2RYb3dPVWxWWjJSaFVUaGZkMFpWV1VKMVkyaFFjakkyU0Rsb2VUbG9SMHRZVjJrdE5IbEZjRzV3YjJaVFprOTFWQzEwU1ZsUmJsUTBSRzh4WmxWbVdrWllMVkZhWm5CUE5rSndPRkJEVkhwbVRVWkVZMU5zY25kcWNrSkROMHA0V1VSelMxRnBZVkpVVUUxd1RGVkdkakZNTlZCdlRub1NGMFpET0ZSaE5IWmlRbU4xTm5GMGMxQjBUa2hNT0ZGM0dpSkJTRTR3UlRkRk1tbEVVMkZYWDIwNVRVaE9PV3BGUTNaWWJXUkplbGx6WkZSQjo0ZWIzMjYxMA",
+      "id": "MjdZdUY1ZVZJQTBvdENXWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblV0T1ZGbVIyeFdSMk5aTkVka1JqRkNMVEJFVEVSRmRFWm1Za1JWYUhwSmQyc3dWV0Y0VVdaZmNqQjNiVk0xYWtkd1lWWlJNVWxmTm1WRmMxOVRkRFpTTmpreFdYZG1MVUpTVG01TVVrYzVTM2wxYlVWUWJWVkthbGR4Um14SWQwbHRWRjlHTlhSaU1WYzROVWt4TkRCVmNtcFFaRFJrVG10M1NVVlJaSE5MTlY5VVJHZ1NGMWh1TUZWaE5UZE9TSFV6TVd0UVNWQm5PUzFWTmtFMEdpSkJTRTR3UlRkSFRXdEpkRFJoYmxWUmFFbHBlVXQxVm5abFpUSktaamxRVnpsMzo0ZWIzMjYxMA",
       "title": "Data Analyst/Data Engineer",
       "company": "Rockwoods Inc",
       "location": "McLean, Virginia",
@@ -1108,7 +1160,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "MjdZdUY1ZVZJQTBvdENXWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa0puZEdNd01VZ3hSRFJCVmpoRmFHbHhiV3gwY2t4QmMyeDNUVUpmV0RGUmVqaE1Wa3N0T1doUlMyVnJialpwV25aNVoxVjRjbnA2ZFVSNGVXOHlZbEZJTVZkaU1WWm5VVGxMWW5sQ2RWSkNjRlpVUzNSa2JFRjJWbEpoZHpJeFYyZHdXbXhwWTJSdlJUZGpOM3BtY0c1RWNHOWpjV1JCVjJaRE5XRk5VbkpWV0MwdFgyRVNGMFpwT0ZSaE5tMVpRelJoZVcxMGExQTFTM1pqY1ZGUkdpSkJTRTR3UlRkRmR6ZG1Wa2RUTlRZNFlWY3hNMWh3VmtwdFdGUjRkR1Z0ZDNoQjo0ZWIzMjYxMA",
+      "id": "MjdZdUY1ZVZJQTBvdENXWkFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZVzVITUhsM1ZHdEphSEJWV1VKUVYzSnFXVXhhTmtsNlNUUmZlRWM1ZGpaWFRqVnljV2RWU1VOamFtVnBTSFoyUVRkWWVVcFFjMFI2Y214RGFXcFhPSFZ5ZEdOeFprVTNXbVJHUjBjdGNUbERVVXczYUdOSFRHb3laekJQTlZNM1dFTlVVM2syWkdaM1ZYVkhZWGxMY0VOblltb3djVjl3UWtZellVUk1kVkZVY1RNNWIza1NGbGxJTUZWaE5tbzJTMTlUYUd0UVNWQXhTVlJXV1VFYUlrRklUakJGTjBoeVNqSjNXWEZyWm1jNFZrRjRiRkozVVdOQ2FtWmZNbVpsTldjOjRlYjMyNjEw",
       "title": "Data Analyst/Data Engineer",
       "company": "Rockwoods Inc",
       "location": "McLean, Virginia",
@@ -1121,7 +1173,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "M2ZsRE0yU01mSUJwOHhHMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVJCUjNjMFdVNWxZbTlpUmxGM2VrZHZWWE5CWlcxeFZFaFNTMjUzYzNCUVpXUnFiV0pRZVRaRlJISkxZVVUwWmxJNGExaHlNVWxxUlhCbVNXeFBkVzVLVTJOWVdXWlNWWEpZY2xwWFNETjBUVjl4ZDFCYWFsTkRWRWt0YjBsUlkyYzVUVUZZY0dsdlJYSk5SRTlHU0c4MFFXbHhRMk5MWkZwSlpYSXdhME52Ym1oV2VGa1NGMFo1T0ZSaE9FTmtTR0ZmWVRWT2IxQXhPVkJPTmxGckdpSkJTRTR3UlRkSE1qWjZjbFppYVRScmVqTXpOVzlIT1d0SWFXaEdUSEJmWVRGQjo3NTY4OGE3Yw",
+      "id": "M2ZsRE0yU01mSUJwOHhHMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVVpPUTJ0WlgwcEVPQzA1TWxod1RFaHZjSGhDWkc1dk5sQnhOMWh3WW1oR2NsUlZWbFJGZFd4TmVrZENXbnBhYWxwM2RqbFJOamR5U0ZZM2JITk1jakl6T0MxelRTMTVjV0l4Y0dkelVURjVXbEJmWDFFNE5HVnlXRFpKTTI5Q05tWmxUR1UzVjBwQ1ZsRTFjR2hKWjNVeFZGWkNVV1J6UVVRM1MwZHROakl3YVhkeWRGQVNGMWxZTUZWaExXMXdTMjlRVG10UVNWQjJaSHBUTkZGdkdpSkJTRTR3UlRkSGIyeGlaMHhGVTJsaFdtdG5XbGxuVlhVd01WVnZUSFUzTTFobjo3NTY4OGE3Yw",
       "title": "Founding ML Engineer, Forecasting",
       "company": "Tellwise",
       "location": "US",
@@ -1134,7 +1186,7 @@
       "sponsorship": "unknown"
     },
     {
-      "id": "M2ZsRE0yU01mSUJwOHhHMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkpzVTBsM2JYWXRhMTlxWkZjdFMwdExUekYxUVVoRFlVdGZTMlZ4TUVsdFFXdDVhM28wT0hsTWJYTjFiSEJ2TFVkR2RXRXhjVU51U1ZweWNqQkJVRXB6Yms0eGJsUm9hbVZaVEMxdmNsZGpVbUZxVFdsR1ZqaHJZMWx4ZDJ4aVlsaHpkRXB5VTFaelZrNWFRM3BDV1dsaFYxODJRbU0yUmw5UmVVTnhUMHBNUjI1dU1UWVNGMGRET0ZSaE9XRlZTR1YyYXpWT2IxQjFTbkZpWjBGTkdpSkJTRTR3UlRkSU1UTnlSa1IzUkVKR2VrMXpjMTlHV0Uxa2JXUnFiV3BIYWxKQjo3NTY4OGE3Yw",
+      "id": "M2ZsRE0yU01mSUJwOHhHMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlZtVDBWc1dFaDNWSFZMZFVaVVgwWnZRVlZUYzI5UFFtdHZPVXRoUWpkaVJYRmFUV2xyVWxoWFdUVlpkRlZvTjJ0eU9WcHJRalJFVEVkYVJFVjVSa1E0UWpBdFdrVjNWak5JU1VGR2RWOTBWalJ5VFdkTlpsUjRRWEV6VEVoeFJ6TnBPR1Z1YlRVNFowUndha2xEY25ZeFpXOVZMVGRXVG05MVlqbDVWRlJLY0dGZlRWSVNGMWt6TUZWaE9FZEpRbUo1V1RRdFJWQnVMV1l6TkVGbkdpSkJTRTR3UlRkSFVHWmlTWHAzV2pSbGFuUk5Na0Z2ZUhaUWVITTJTbG81VEZwbjo3NTY4OGE3Yw",
       "title": "Founding ML Engineer, Forecasting",
       "company": "Tellwise",
       "location": "US",
