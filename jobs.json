@@ -1,85 +1,7 @@
 {
-  "updated_at": "2026-12-20T17:36:35.835Z",
-  "count": 15,
+  "updated_at": "2026-12-21T21:27:00.241Z",
+  "count": 5,
   "jobs": [
-    {
-      "id": "S3poM0dkaWpyYWRPRWRTX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzk0YUROdVkxWnZPVlJmZDFCSVdqWlBSMDVLWkRsc1ExVjNSbkZrYTNKMFJVcHJiVmRJUkV0eU4zRmxWVGRKTFdkclQxRTRUVEV4Y2twdU4xUjJMVGhZWTBSdVgzVjNObmQyWjFFdFpIVXphVTAwT1hnMlVuQkVORlZ2YVhwSE5qTXpiM2REZEZWb2NqZDFOMmRMZVdWRk4xSlJPRzB5U0RJemNFSkVaWHBTYnpkaVRWb1NGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkSVZubDVOVmRTV2t0elJsaHhSbWR0YjI1WlpuTkNNbk5tWjFObjoxYTdmNjVkNw",
-      "title": "Data Scientist II, Manufacturing Analytics & AI",
-      "company": "BioMarin Pharmaceutical",
-      "location": "San Rafael, California",
-      "posted_at": "2026-12-16T00:00:00.000Z",
-      "url": "https://www.biomarin.com/job/data-scientist-ii-manufacturing-analytics-ai/",
-      "source": "BioMarin Pharmaceutical",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 9,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "VVdqczBGSFl5bk9qSWlzWEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbU5VTWkxYVlrVmFTbmhMUVhFd1VtRXhNR0p6VmxrMVIxWTBRWGhzVG5GRWR6SmtaRGx0YTFodFZqbHlSazlLYnpsdlRqVjJVVFpzVVdKelJsVndTRVY2WVhaUVIwbEtUMHRKZDNGNk5HTktjRTQxUlhZeFpsa3lUbVZmUkc0MVFXTk9Oa1ZyTFZNMVltaHlSWHB1YUVwWlRFeDJYM00xUVV4dmEycFRkMGhyVkRaVU5WTVNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkRlZraFNkalJzY25CdFZWcE5OMHd0VFZWUWJpMTJaRGxqY0VGbjpiNTA1NjczZA",
-      "title": "Senior Associate, Data Scientist - Alternative Data Strategy",
-      "company": "Capital One",
-      "location": "Tysons, Virginia",
-      "posted_at": "2026-12-19T00:00:00.000Z",
-      "url": "https://www.adzuna.com/details/6012332906",
-      "source": "Adzuna",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 8,
-      "sponsorship": "unknown"
-    },
-    {
-      "id": "SnBjREVBM2p2NEgwQUp0TEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkJQVFVkcFVpMVNTWEI2WlRkdE9WWklTV0Z4TUdKelFuaFFhV3RETUVaa01sRjNSRWhLTUZWUE0zWmtiakIyV2t0QmJqVTBRM2huVWs5c2NXRXhkbnBuUzNjM2JEbFNNeTB4Y3pVeVMwcFdMVVF0WjJjek5sbFlZbEpXYkd4QmFYRnhOMmRvVW5wVGFEaFBNelJhY0hNeU9XTkNjMmQzVG5waFExVTViMmx4V1RoM1Qza1NGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkR1NVNVNSbkp5Y2pSeFpWZzFOM0p3VjBkcWREZHZTV3hNYTNKbjo2ODE5MTMzZQ",
-      "title": "Applied Data Scientist",
-      "company": "Protagonist",
-      "location": "Merrifield, Virginia",
-      "posted_at": "2026-12-18T00:00:00.000Z",
-      "url": "https://www.monster.com/job-openings/applied-data-scientist-northern-virginia-va--4e995afa-915c-4cef-a096-ee9488161ca3",
-      "source": "Monster",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 8,
-      "sponsorship": "no"
-    },
-    {
-      "id": "bEI4aTZ6ZTkxcFQ5Yl9lMUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkk1ZEV0SGFIVTBSR3h3YWt0VU9EbEVWMUp5ZDFCS2NVVjFYME5SUzNsZmVta3pOWFJCUm1aT05HcHBaVVJRUVRBNFFubHFTVGh0Ym1WckxUaGxSeTFZWjJwVVpuVjJNM2M1VjJSSlVqTXlja2syYjI0M016bDJWbTFHYjBSSFNVUnlZVFJhVVVwM2VURk9SME5aWjFselpGcDZhVmRMU1VSTWFEZFJXR1F6WDFaclprSVNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkR05ITndTWGRzT1RkRFowNXpWbWxmWlhOdldXaHVNRFYxT0ZOQjoxNzAyYTNlYw",
-      "title": "Data Scientist, Junior",
-      "company": "Booz Allen",
-      "location": "Arlington, Texas",
-      "posted_at": "2026-12-17T00:00:00.000Z",
-      "url": "https://www.talent.com/view?id=650953785949557777",
-      "source": "Talent.com",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 6,
-      "sponsorship": "no"
-    },
-    {
-      "id": "djFMb1VyeWdyNmM2eVNadEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV0UzUmtsdU0yNXRibVJZZVhWa2QwWjZMVWxZYXpOd1JXNXliMmRxTkZob1ZHZHVTV1pEVFRscU9HTXhUM0JuWDBkNFJtSkpTSFZ0YmtJdExYSXlXVTF2VEVkdlp6TTJiWFF4VTJFd2Iya3lNWFF5YUZCZmFYQktlVXh4YmpWRGJuRnRWMVZqVW1kWU5GRlFaMFJoV1ZsR2FUZEhkamRVYTNGS1dsQkpkVU4wWjNoUmJHSVNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkSU5uRjVVWGRPVEc5Rk4zVkxPVGRyUkRFdE55MTBVWFkyV0c1Ujo3MjIyMmI5OQ",
-      "title": "Data Scientist [Multiple Positions Available] | Hoboken, NJ, USA",
-      "company": "JPMorgan Chase & Co.",
-      "location": "Hoboken, New Jersey",
-      "posted_at": "2026-12-15T00:00:00.000Z",
-      "url": "https://www.efinancialcareers.com/jobs-United_States-NJ-Hoboken-Data_Scientist_Multiple_Positions_Available.id25082869",
-      "source": "EFinancialCareers",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 6,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "VEVfVlRFc1pXdENTeGJRaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEkxVVZFM1QzcHJUM0ZpV1dRNGJ6TjBZa0ZJV0cxZmNFSXpaWGRNUlZwaFlXYzFZMFY2WldSWlpFeGZPVGt5VXpVM01IUkljMUpMVTNVMllsZFhOVFJCWHkxWk1sVmtWVTVtV0ZkWVJETjRlamhPYlRSMVEzWkdXVkZ2WjA0eVZVMDVPRXB2U0hkRVVqUmFiREF3UkhONVFUSnJVVE5WWVRselZFUm9SMEpHWTBWT2FHVVNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkRlZrRnphRk5PZDFodVQwMHhWbVpGTUdWc1lXbHlWM04yTFZoUjpkM2U1YTdmNA",
-      "title": "Expert Data Scientist (AI) 🏆",
-      "company": "Nestlé IT",
-      "location": "Arlington, Virginia",
-      "posted_at": "2026-12-16T00:00:00.000Z",
-      "url": "https://devitjobs.com/jobs/Nestl-IT-Expert-Data-Scientist-AI",
-      "source": "DevITjobs",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 5,
-      "sponsorship": "friendly"
-    },
     {
       "id": "Q0JmUzNEZTJLQkxtUWxPY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbVIxWW5kRVUyRnVWa3BYZDFObldETjZaV2RoZERablJITkRXa3RHU2pCVGNUTklUM1JtVlhBeFNWUmZRMWxXVkVOaGVubE1UMnN6Y0hoUldWbHBObmMxYlROT1EzaFRNVTlMU0haRVNIZHViRmxQV2pKblVIbzRlREJ5TmxjeE5qZEVWWEoyWkdSTU1IaDNNbWgxT1V0NldsODNiM05uUmtKWmIzQTRVMHN4VFU1V2FqWVNGMnBETUdsaE5WOHRSRFoxTm0xMGExQjJTM2xoTWtGdkdpSkJTRTR3UlRkSWQxZDNTSFJrWDIxMFNVZGFMVjltVFZSS1VGUTFVRm90U0dobjo2OTVlNThjNQ",
       "title": "Programmer Analyst - Marketing Analytics (entry-level data scientist)",
@@ -144,58 +66,6 @@
       "remote": false,
       "match_score": 5,
       "sponsorship": "friendly"
-    },
-    {
-      "id": "UUZuOFdiQjdXOU1uZGdCd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV0ZFV25oT1lVWldka016YkZoTmRqWmZPRWx5UVVWbmFsRjVkbDlyVFhsemRUTlFMVTFCTkU1UFRXUk1lVXRSVW01d05HVnZOa1IxUmxoVGJYZFhiWGxDVFRjd2MzbzVjRTQxZVVob1oxaHpTVVV5ZUc1MlJsbE5WbWxWVm05Wk9WOU5lWEZUVVVSQ1RVSTVWblZPWVVvMU5UbDVhemxNVWtGd2RHSnlSRzlXYmxSNVYwNFNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkSWVGb3lOMk5zZEdJdFVFVmpPVVpsY3paWldXNXZhbEJtUnpobjphYjYyZThhOQ",
-      "title": "Data Scientist - 153978",
-      "company": "The NPD Group",
-      "location": "Port Washington, New York",
-      "posted_at": "2026-12-13T00:00:00.000Z",
-      "url": "https://builtin.com/job/data-scientist-153978/13338690",
-      "source": "Built In",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 4,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "NmZoU0s1OWNKUUg5NzU4RUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbmRuUkhaNE0zSlpTRzFDTUhKeVUxZHplbFl3TlhjMVJUQjNUVzlOWlVwS1dtUnBObkoyYjNaeVZuVnhPRmt0Tkd0MFRIQnNhMkl3WmswMmNIUkVVbEJxZVd4eE9FcGZlVUl6Y2pkc1VFcE9WVVJ5TXpadmRFWmxTbWd6ZEY5Zk5HVnZkRVYzVVdaMloxSjZOR2RIZFd3NFpGOXpaVUpvVjA5blZWWnFibTFQUjIwMFNGOFNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkSVIzVnNXVlJ3YW1Gd1RHeHZOemxTUm14M1NrWjJTVEJtTnpOQjoxZmYzYjljNA",
-      "title": "Data Scientist.",
-      "company": "Veterans Benefits Administration",
-      "location": "Washington, District of Columbia",
-      "posted_at": "2026-12-18T00:00:00.000Z",
-      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-veterans-benefits-administration-4504174689",
-      "source": "LinkedIn",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 3,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "SDBadmV2SUhsNzNYRWhQYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFl0VW05WloxRnFWSEExV0daU05tMDJRVUUwVEZObGRXSTRZVTg0WkU1M1VqSjZSMmRIVmtneFFraHpVRnA1YzJ0RFZEWTVjV1prWHpnMGNYRlBRbkUxV0V0b1IwdHRkR0V3VldsRFVrWlNNblpRVTJJNVpEZHBlWEZqY0ZnM01EQXlRMjB4VG5reFpHWTJha2R2TUc1a2VVbERRelJFV1V4alEwMUVSVUUzYm5sck9WOFNGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkR1dWVmtUakptTTI5U2FVUkxjMmgxYUVGT1VtbEZZM3B6VERCUjpmN2Y3NGNhNQ",
-      "title": "Data Scientist - Payments Risk Management & Data analytics | San Jose, CA, USA",
-      "company": "PayPal, Inc.",
-      "location": "San Jose, California",
-      "posted_at": "2026-12-19T00:00:00.000Z",
-      "url": "https://www.efinancialcareers.com/jobs-United_States-CA-San_Jose-Data_Scientist_-_Payments_Risk_Management__Data_analytics.id25098547",
-      "source": "EFinancialCareers",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 2,
-      "sponsorship": "friendly"
-    },
-    {
-      "id": "dXhhellkdGVhQmxKdnFzTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbkY0V0hKalIwMVBOSFJuWWpVM1VWcGxaVTFoYm5Ka05pMTVTVlp0ZDI1eWVHd3pYMjlQYjBndFpHOXhNakJrTW0xc1pVNU1SVlZvY0Y5S1ZYRXRRMFZIT1ZKeGRVdDRPRzFoVEZWM1NYRnNSREV3WnpWcWNqSmpkMWRVYTB0clRFNUNSVmg1ZUhCM1kyYzFXbHByYW1WSWJVVjFXVEJLVTBvMWFHOHhRbU5NYUhKNmMwZ1NGMGxvU1c5aE5sOW9SRGMzWjNKMVJWQTBXbDl6T0ZGekdpSkJTRTR3UlRkR1RFMU5VR1pJT0VWMVVuUjFkVXhqTUVKTGVqSnZNVWR1V1VsUjoxZmYzYjljNA",
-      "title": "Data Scientist",
-      "company": "Deloitte",
-      "location": "Rosslyn, Kentucky",
-      "posted_at": "2026-12-18T00:00:00.000Z",
-      "url": "https://www.recruit.net/job/data-scientist-jobs/755A125362DD6E0F",
-      "source": "Recruit.net",
-      "role_category": "Data Scientist",
-      "remote": false,
-      "match_score": 2,
-      "sponsorship": "unknown"
     }
   ]
 }
